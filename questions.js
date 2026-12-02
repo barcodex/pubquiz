@@ -41,7 +41,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 86.75
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q02",
@@ -74,7 +75,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 77.11
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q03",
@@ -106,7 +108,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 51.2
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q04",
@@ -136,7 +139,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 27.71
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q05",
@@ -169,7 +173,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 43.98
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q06",
@@ -202,7 +207,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 65.06
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q07",
@@ -234,7 +240,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 57.23
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q08",
@@ -266,7 +273,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.4,
         "teamsAnsweredPercent": 82.35
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q09",
@@ -298,7 +306,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.4,
         "teamsAnsweredPercent": 58.82
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q10",
@@ -328,7 +337,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.4,
         "teamsAnsweredPercent": 88.24
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q11",
@@ -362,7 +372,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.4,
         "teamsAnsweredPercent": 84.31
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q12",
@@ -394,7 +405,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.4,
         "teamsAnsweredPercent": 96.08
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q13",
@@ -426,7 +438,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.4,
         "teamsAnsweredPercent": 90.2
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q14",
@@ -458,7 +471,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.4,
         "teamsAnsweredPercent": 27.45
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q15",
@@ -488,7 +502,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 77.78
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q16",
@@ -520,7 +535,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 83.33
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q17",
@@ -550,7 +566,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 100.0
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q18",
@@ -583,7 +600,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 88.89
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q19",
@@ -615,7 +633,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 61.11
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q20",
@@ -648,7 +667,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 72.22
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q21",
@@ -680,7 +700,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 83.33
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q22",
@@ -714,7 +735,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 100.0
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q23",
@@ -747,7 +769,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 22.22
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q24",
@@ -781,7 +804,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 90.97
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q25",
@@ -811,7 +835,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 51.61
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q26",
@@ -844,7 +869,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 87.1
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q27",
@@ -877,7 +903,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 98.71
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q28",
@@ -909,7 +936,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 3.4,
         "teamsAnsweredPercent": 63.58
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q29",
@@ -942,7 +970,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 3.4,
         "teamsAnsweredPercent": 26.01
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q30",
@@ -975,7 +1004,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 3.4,
         "teamsAnsweredPercent": 94.8
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q31",
@@ -1007,7 +1037,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.4,
         "teamsAnsweredPercent": 97.18
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q32",
@@ -1040,7 +1071,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.4,
         "teamsAnsweredPercent": 73.24
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q33",
@@ -1072,7 +1104,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 81.08
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q34",
@@ -1106,7 +1139,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 75.68
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q35",
@@ -1138,7 +1172,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.9,
         "teamsAnsweredPercent": 64.44
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q36",
@@ -1171,7 +1206,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.9,
         "teamsAnsweredPercent": 57.78
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q37",
@@ -1201,7 +1237,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.9,
         "teamsAnsweredPercent": 66.67
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q38",
@@ -1233,7 +1270,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 75.0
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q39",
@@ -1265,7 +1303,8 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 96.15
       },
-      "media": null
+      "media": null,
+      "batch": 1
     },
     {
       "id": "q40",
@@ -1295,8 +1334,1302 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.9,
         "teamsAnsweredPercent": 80.0
       },
-      "media": null
+      "media": null,
+      "batch": 1
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "theme": "nature / literature",
+      "en": {
+        "question": "In a novel by Miguel Ángel Asturias, which insects are born when two stones hit each other?",
+        "answer": "fireflies",
+        "accept": [
+          "glow-worms",
+          "lightning bugs"
+        ],
+        "comment": "When stones strike each other, a spark flies out, and in the novel each spark becomes a firefly.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Какие насекомые, согласно роману Мигеля Асту́риаса, появляются на свет, когда камни ударяются друг о друга?",
+        "answer": "светлячки",
+        "accept": "светляки",
+        "comment": "когда камни ударяются – возникает искра, которая становится светлячком."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 485602,
+        "questionUrl": "https://gotquestions.online/question/485602",
+        "packId": 7135,
+        "packTitle": "Большая перемена (2019)",
+        "packUrl": "https://gotquestions.online/pack/7135",
+        "numberInPack": 2,
+        "packDifficulty": 0.1,
+        "teamsAnsweredPercent": 98.21
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "theme": "TV / humour",
+      "en": {
+        "question": "In one TV series, THEY dream of banning people from wearing turtleneck sweaters. Who are THEY?",
+        "answer": "vampires",
+        "accept": [],
+        "comment": "A turtleneck makes it hard to bite someone's neck.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В одном сериале ОНИ мечтают запретить людям носить свитера с высоким горлом. Кто ОНИ?",
+        "answer": "вампиры",
+        "accept": "вурдалаки; упыри",
+        "comment": "водолазки мешают вампирам кусать жертв в шею."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 485613,
+        "questionUrl": "https://gotquestions.online/question/485613",
+        "packId": 7135,
+        "packTitle": "Большая перемена (2019)",
+        "packUrl": "https://gotquestions.online/pack/7135",
+        "numberInPack": 13,
+        "packDifficulty": 0.1,
+        "teamsAnsweredPercent": 87.5
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "theme": "words",
+      "en": {
+        "question": "We hope our questions won't bore you. Which action did G. K. Chesterton call \"a silent scream\"?",
+        "answer": "a yawn",
+        "accept": [
+          "yawning"
+        ],
+        "comment": "A wide-open mouth, but no sound.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Редактор пакета надеется, что наши вопросы не заставят вас скучать.\nКакое действие Гилберт Честертон назвал беззвучным воплем?",
+        "answer": "зевание",
+        "accept": "зевок",
+        "comment": ""
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 494234,
+        "questionUrl": "https://gotquestions.online/question/494234",
+        "packId": 7264,
+        "packTitle": "Лига разума",
+        "packUrl": "https://gotquestions.online/pack/7264",
+        "numberInPack": 1,
+        "packDifficulty": 0.4,
+        "teamsAnsweredPercent": 94.74
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "theme": "history",
+      "en": {
+        "question": "Describing his attacks of IT, William Willis says his blankets were so wet it was as if they'd been dipped in a river. What kind of IT started in an American state in 1848 and lasted about 12 years?",
+        "answer": "the Gold Rush",
+        "accept": [
+          "gold fever",
+          "California Gold Rush"
+        ],
+        "comment": "IT is a fever (the sweating kind). In English the 1848 California event is called the Gold Rush, though people also called it \"gold fever\".",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Описывая свои страдания от приступов ЕЁ, Уильям Уиллис упоминает одеяла, которые были такими, будто их окунули в реку. Какая ОНА началась в американском штате в 1848 году и продолжалась 12 лет?",
+        "answer": "золотая лихорадка",
+        "accept": "",
+        "comment": "ОНА – это лихорадка. В 1848 году в Калифорнии началась «Золотая лихорадка»."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 494235,
+        "questionUrl": "https://gotquestions.online/question/494235",
+        "packId": 7264,
+        "packTitle": "Лига разума",
+        "packUrl": "https://gotquestions.online/pack/7264",
+        "numberInPack": 2,
+        "packDifficulty": 0.4,
+        "teamsAnsweredPercent": 94.74
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "theme": "literature / nature",
+      "en": {
+        "question": "The answer to the riddle \"Who has children only after turning grey?\" is mentioned in the title of a 1957 book. Name the American author of this book.",
+        "answer": "Ray Bradbury",
+        "accept": [
+          "Bradbury"
+        ],
+        "comment": "The riddle's answer is the dandelion, whose white seed head appears after the flower. \"Dandelion Wine\" is Ray Bradbury's 1957 novel.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Ответом на загадку: \"Кто даёт потомство, лишь став седым\" – является ОН. ОН упоминается в названии произведения 1957 года. Назовите американца, автора этого произведения.",
+        "answer": "Рэй Брэдбери",
+        "accept": "по фамилии",
+        "comment": "Ответ на загадку – одуванчик. «Вино из одуванчиков» – повесть Рэя Брэдбери."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 494252,
+        "questionUrl": "https://gotquestions.online/question/494252",
+        "packId": 7264,
+        "packTitle": "Лига разума",
+        "packUrl": "https://gotquestions.online/pack/7264",
+        "numberInPack": 19,
+        "packDifficulty": 0.4,
+        "teamsAnsweredPercent": 100.0
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "theme": "literature",
+      "en": {
+        "question": "Ozzy Osbourne says that to DO IT well you need an excellent memory. When the hero of an 1881 Italian story DID IT, everyone could see it right on his face. Name this hero.",
+        "answer": "Pinocchio",
+        "accept": [],
+        "comment": "To DO IT means to lie. When Pinocchio lied, his nose grew.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Оззи Осборн утверждает, что, чтобы ДЕЛАТЬ ЭТО, нужно иметь отличную память. Когда герой итальянского произведения 1881 года ДЕЛАЛ ЭТО, то результат был, так сказать, \"на лице написан\". Назовите этого героя.",
+        "answer": "Пиноккио",
+        "accept": "",
+        "comment": "ДЕЛАТЬ ЭТО – врать. Когда герой Карло Коллоди врал, у него увеличивался нос."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 494256,
+        "questionUrl": "https://gotquestions.online/question/494256",
+        "packId": 7264,
+        "packTitle": "Лига разума",
+        "packUrl": "https://gotquestions.online/pack/7264",
+        "numberInPack": 23,
+        "packDifficulty": 0.4,
+        "teamsAnsweredPercent": 100.0
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "theme": "fairy tales",
+      "en": {
+        "question": "A child-abduction alert system has strict protection against false alarms. An article about this system mentions HIM. Who is HE?",
+        "answer": "the boy who cried wolf",
+        "accept": [],
+        "comment": "If there are too many false alarms, people stop reacting to real ones, just like in Aesop's fable.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В системе оповещения о похищении детей реализована сложная защита от ложных тревог. В статье об этой системе упомянут ОН. Назовите ЕГО четырьмя словами.",
+        "answer": "мальчик, который кричал «Волки!»",
+        "accept": "мальчик, который кричал «Волк!»",
+        "comment": "чтобы избежать кейса из известной басни, в системе установлены строгие критерии для оповещений."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501612,
+        "questionUrl": "https://gotquestions.online/question/501612",
+        "packId": 7423,
+        "packTitle": "Турнир памяти Мироновича 2025",
+        "packUrl": "https://gotquestions.online/pack/7423",
+        "numberInPack": 2,
+        "packDifficulty": 0.9,
+        "teamsAnsweredPercent": 95.24
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "theme": "fairy tales",
+      "en": {
+        "question": "British woodworkers sometimes lived deep in the forest and used sawdust for a certain purpose. In a story written down in the 19th century, something else was used for the same purpose. What?",
+        "answer": "breadcrumbs",
+        "accept": [
+          "bread"
+        ],
+        "comment": "Sawdust marked the way back to the hut. Hansel and Gretel (Brothers Grimm) marked their path with breadcrumbs.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Британские плотники иногда селились глубоко в лесу для заготовки древесины. Опилки плотники использовали с некой целью. В сюжете, записанном в девятнадцатом веке, с той же целью использовали… Что?",
+        "answer": "хлебные крошки",
+        "accept": "",
+        "comment": "Опилками помечали маршруты, например, к хижине. В сказке о Гензеле и Гретель путь указывали хлебные крошки."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501624,
+        "questionUrl": "https://gotquestions.online/question/501624",
+        "packId": 7423,
+        "packTitle": "Турнир памяти Мироновича 2025",
+        "packUrl": "https://gotquestions.online/pack/7423",
+        "numberInPack": 14,
+        "packDifficulty": 0.9,
+        "teamsAnsweredPercent": 90.48
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "theme": "science",
+      "en": {
+        "question": "A chemist described a strange reaction that stopped whenever he went home and started again when he came back to the lab. This happened because the chemist never forgot to... do what?",
+        "answer": "turn off the light",
+        "accept": [
+          "switch off the lights"
+        ],
+        "comment": "The reaction needed light, not the chemist.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Один химик описал специфическую реакцию, которая прекращалась, когда он уходил домой, и возобновлялась, стоило вернуться в лабораторию. Такой эффект возник из-за того, что химик не забывал… Закончите двумя словами.",
+        "answer": "гасить свет",
+        "accept": "выключать свет",
+        "comment": "реакцию поддерживал свет. Уходя из лаборатории, химик его выключал."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501634,
+        "questionUrl": "https://gotquestions.online/question/501634",
+        "packId": 7423,
+        "packTitle": "Турнир памяти Мироновича 2025",
+        "packUrl": "https://gotquestions.online/pack/7423",
+        "numberInPack": 24,
+        "packDifficulty": 0.9,
+        "teamsAnsweredPercent": 95.24
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "theme": "cartoons",
+      "en": {
+        "question": "A very self-confident rapper says he DOES IT whenever his rival prays. To make a cartoon heroine stop DOING IT, her friends build a haunted house. What does DO IT mean?",
+        "answer": "to hiccup",
+        "accept": [
+          "hiccups"
+        ],
+        "comment": "There's a belief that you hiccup when someone is thinking about you, and a good scare is a classic cure for hiccups.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Один рэпер с завышенным самомнением говорит, что ДЕЛАЕТ ЭТО, когда оппонент молится. Чтобы героиня одного мультфильма перестала ДЕЛАТЬ ЭТО, её друзья строят “Дом ужасов.” Что такое ДЕЛАТЬ ЭТО?",
+        "answer": "икать",
+        "accept": "",
+        "comment": "Считается, что ты икаешь, когда о тебе кто-то думает. А один из способов борьбы с икотой – напугать икающего."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501635,
+        "questionUrl": "https://gotquestions.online/question/501635",
+        "packId": 7423,
+        "packTitle": "Турнир памяти Мироновича 2025",
+        "packUrl": "https://gotquestions.online/pack/7423",
+        "numberInPack": 25,
+        "packDifficulty": 0.9,
+        "teamsAnsweredPercent": 100.0
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "theme": "cinema",
+      "en": {
+        "question": "The torch lady in the Columbia Pictures logo sometimes plays along with the film. Before a 2019 film from a famous franchise, she put THEM on while holding her torch. What are THEY?",
+        "answer": "sunglasses",
+        "accept": [
+          "dark glasses",
+          "shades"
+        ],
+        "comment": "The film was \"Men in Black: International\". Agents put on sunglasses before the bright flash of the memory-erasing device.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Девушка с заставки Columbia Pictures иногда совершает действия, обыгрывая детали сюжета фильма. Перед началом фильма 2019 года, являющегося одной из частей известной франшизы, девушка, держа в руке факел, надела ИХ. Что такое ОНИ?",
+        "answer": "солнцезащитные очки",
+        "accept": "чёрные очки; тёмные очки",
+        "comment": "Персонажи «Людей в чёрном» перед вспышкой стирателя памяти надевают солнцезащитные очки."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501611,
+        "questionUrl": "https://gotquestions.online/question/501611",
+        "packId": 7423,
+        "packTitle": "Турнир памяти Мироновича 2025",
+        "packUrl": "https://gotquestions.online/pack/7423",
+        "numberInPack": 1,
+        "packDifficulty": 0.9,
+        "teamsAnsweredPercent": 76.19
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "theme": "literature",
+      "en": {
+        "question": "A fantasy novel is set during the Napoleonic Wars. An English magician wants to make it rain THEM on the French army, but he isn't allowed, because it might actually help the enemy. Name THEM.",
+        "answer": "frogs",
+        "accept": [],
+        "comment": "The French eat frogs' legs, so a rain of frogs would just feed them. (The novel is \"Jonathan Strange & Mr Norrell\".)",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Действие одного фантастического романа происходит в годы Наполеоновских войн. Английский волшебник хочет устроить французам дождь из НИХ, но ему не разрешают, так как это может быть полезным для врагов. Назовите ИХ.",
+        "answer": "лягушки",
+        "accept": "",
+        "comment": "Веллингтон отказывает волшебнику: французов лягушкой не напугаешь, французские повара умеют готовить лягушек."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 485574,
+        "questionUrl": "https://gotquestions.online/question/485574",
+        "packId": 7134,
+        "packTitle": "Большая перемена (2018)",
+        "packUrl": "https://gotquestions.online/pack/7134",
+        "numberInPack": 19,
+        "packDifficulty": 0.8,
+        "teamsAnsweredPercent": 89.58
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "theme": "history",
+      "en": {
+        "question": "A Māori tribe was trying to find a thief. All they knew was that the thief had bad THEM. So they performed a silly dance in front of the suspects and found the thief. What are THEY?",
+        "answer": "teeth",
+        "accept": [],
+        "comment": "The suspects laughed at the funny dance and showed their teeth.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Однажды племя ма́ори пыталось найти вора. Было известно только то, что у вора плохие ОНИ. Тогда перед подозреваемыми был исполнен танец с нелепыми движениями, и преступника опознали. Назовите ИХ.",
+        "answer": "зубы",
+        "accept": "",
+        "comment": "увидев нелепый танец, подозреваемые рассмеялись, и по кривым зубам преступник был опознан."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 485580,
+        "questionUrl": "https://gotquestions.online/question/485580",
+        "packId": 7134,
+        "packTitle": "Большая перемена (2018)",
+        "packUrl": "https://gotquestions.online/pack/7134",
+        "numberInPack": 25,
+        "packDifficulty": 0.8,
+        "teamsAnsweredPercent": 72.92
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "theme": "geography",
+      "en": {
+        "question": "In a nature documentary, the jungle-covered Yucatán is called THIS in Mexico's crown. Which gem?",
+        "answer": "an emerald",
+        "accept": [],
+        "comment": "The Yucatán peninsula is covered in green jungle.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В фильме о природе покрытый джунглями Юкатан называют ИМ в мексиканской короне. Назовите ЕГО.",
+        "answer": "изумруд",
+        "accept": "",
+        "comment": "покрытый зеленью Юкатан – зелёный."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 485584,
+        "questionUrl": "https://gotquestions.online/question/485584",
+        "packId": 7134,
+        "packTitle": "Большая перемена (2018)",
+        "packUrl": "https://gotquestions.online/pack/7134",
+        "numberInPack": 29,
+        "packDifficulty": 0.8,
+        "teamsAnsweredPercent": 83.33
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "theme": "nature",
+      "en": {
+        "question": "Bar-headed geese fly over the Himalayas when they migrate, so they have very big ONES. A character in a Russian novel believes that Londoners' ONES are not pink like a normal person's, but black. Name THEM.",
+        "answer": "lungs",
+        "accept": [],
+        "comment": "The air is very thin over the Himalayas. London's old smog made lungs black.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Во время сезонных миграций горные гуси пролетают над Гималаями, поэтому у этих птиц очень большие ОНИ. Герой произведения Паустовского “Повесть о лесах” считает, что у лондонцев ОНИ вовсе не розовые, как у нормального человека, а чёрные. Назовите ИХ.",
+        "answer": "лёгкие",
+        "accept": "",
+        "comment": "воздух на больших высотах разрежен. Лёгкие лондонцев черны от смога. Леса называют «лёгкими планеты»."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 485571,
+        "questionUrl": "https://gotquestions.online/question/485571",
+        "packId": 7134,
+        "packTitle": "Большая перемена (2018)",
+        "packUrl": "https://gotquestions.online/pack/7134",
+        "numberInPack": 16,
+        "packDifficulty": 0.8,
+        "teamsAnsweredPercent": 85.42
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "theme": "history / literature",
+      "en": {
+        "question": "One of Hemingway's characters, a World War I soldier, never grew a beard, because he was afraid that IT would then stop protecting him. What is IT?",
+        "answer": "a gas mask",
+        "accept": [
+          "gas mask",
+          "respirator"
+        ],
+        "comment": "A gas mask doesn't seal properly over a beard.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Один из персонажей Хемингуэя – солдат Первой Мировой – не отпускал бороду, так как боялся, что тогда ОН перестанет спасать. Назовите ЕГО словом с двумя корнями.",
+        "answer": "противогаз",
+        "accept": "",
+        "comment": "с бородой противогаз неплотно прилегает, и газ проникает внутрь."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 485639,
+        "questionUrl": "https://gotquestions.online/question/485639",
+        "packId": 7135,
+        "packTitle": "Большая перемена (2019)",
+        "packUrl": "https://gotquestions.online/pack/7135",
+        "numberInPack": 39,
+        "packDifficulty": 0.1,
+        "teamsAnsweredPercent": 69.64
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "theme": "sport / cinema",
+      "en": {
+        "question": "Larbi Benbarek was one of the first footballers of African origin to play for France. He was so brilliant that he got a nickname which also appears in the title of a 2003 film, the first in a famous series. What was the nickname?",
+        "answer": "the Black Pearl",
+        "accept": [],
+        "comment": "\"Pirates of the Caribbean: The Curse of the Black Pearl\" (2003).",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Ларби Бен-Барек был одним из первых футболистов африканского происхождения в сборной Франции. За блестящую результативность игрока прозвали ЕЮ. Фильм, в названии которого есть ОНА, вышел в 2003 году и стал первым в серии. Назовите ЕЁ двумя словами.",
+        "answer": "Чёрная жемчужина",
+        "accept": "",
+        "comment": "«Пираты Карибского моря: Проклятие Чёрной жемчужины» стал первым фильмом серии."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 494266,
+        "questionUrl": "https://gotquestions.online/question/494266",
+        "packId": 7264,
+        "packTitle": "Лига разума",
+        "packUrl": "https://gotquestions.online/pack/7264",
+        "numberInPack": 33,
+        "packDifficulty": 0.4,
+        "teamsAnsweredPercent": 89.47
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "theme": "music",
+      "en": {
+        "question": "At the start of his career, the blues guitarist Robert Johnson didn't play very well. But after he DID IT, as he claimed, his playing became incredible. A famous Italian musician is also said to have DONE IT. Name him.",
+        "answer": "Niccolò Paganini",
+        "accept": [
+          "Paganini"
+        ],
+        "comment": "Johnson said he sold his soul to the Devil at a crossroads. Paganini was called \"the Devil's violinist\".",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В начале своей карьеры легендарный гитарист Рóберт Лерóй Джóнсон играл не очень хорошо. Но после того, как, по словам Джонсона, он СДЕЛАЛ ЭТО, уровень его игры невероятно вырос. Считается, что ЭТО СДЕЛАЛ и знаменитый итальянец. Назовите ЕГО.",
+        "answer": "Никколо Паганини",
+        "accept": "",
+        "comment": "Джонсон рассказывал, что продал душу дьяволу в обмен на умение играть. Паганини называли «скрипачом дьявола»."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 494268,
+        "questionUrl": "https://gotquestions.online/question/494268",
+        "packId": 7264,
+        "packTitle": "Лига разума",
+        "packUrl": "https://gotquestions.online/pack/7264",
+        "numberInPack": 35,
+        "packDifficulty": 0.4,
+        "teamsAnsweredPercent": 73.68
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "theme": "sport",
+      "en": {
+        "question": "In a 2014 World Cup quarter-final, Netherlands coach Louis van Gaal DID IT at the very end of extra time, and his team won. This is done much more often in another sport when a team is losing by a small margin. What did he do?",
+        "answer": "changed the goalkeeper",
+        "accept": [
+          "substituted the goalie",
+          "replaced the goalkeeper"
+        ],
+        "comment": "Van Gaal brought on a penalty-specialist keeper just before the shoot-out. In ice hockey, teams pull the goalie for an extra skater.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В четвертьфинале Чемпионата мира 2014 тренер Луи Ван Гал в конце дополнительного времени СДЕЛАЛ ЭТО, после чего его команда одержала победу. Намного чаще ЭТО ДЕЛАЮТ в другом виде спорта при небольшой разнице в счёте. Какие слова мы заменили словами ДЕЛАТЬ ЭТО?",
+        "answer": "заменить вратаря",
+        "accept": "поменять вратаря",
+        "comment": "Перед серией пенальти тренер поменял вратаря. В хоккее вратаря меняют на полевого игрока, когда команда проигрывает с небольшой разницей."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 494265,
+        "questionUrl": "https://gotquestions.online/question/494265",
+        "packId": 7264,
+        "packTitle": "Лига разума",
+        "packUrl": "https://gotquestions.online/pack/7264",
+        "numberInPack": 32,
+        "packDifficulty": 0.4,
+        "teamsAnsweredPercent": 73.68
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "theme": "cinema",
+      "en": {
+        "question": "A man found a dying crocodile, nursed it back to health and kept it at home. A documentary about them is called \"How to DO IT\". Which animated film's title contains the words \"How to DO IT\"?",
+        "answer": "How to Train Your Dragon",
+        "accept": [],
+        "comment": "The documentary is about taming a crocodile; the cartoon is about a dragon.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Однажды Гилберто Шедден обнаружил умирающего крокодила, выходил его и поселил у себя дома. Документальный фильм об этом носит название «СДЕЛАТЬ ЭТО». В название какого мультфильма входят слова «СДЕЛАТЬ ЭТО»?",
+        "answer": "«Как приручить дракона»",
+        "accept": "",
+        "comment": ""
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 449950,
+        "questionUrl": "https://gotquestions.online/question/449950",
+        "packId": 7063,
+        "packTitle": "B-52: S01E09.",
+        "packUrl": "https://gotquestions.online/pack/7063",
+        "numberInPack": 21,
+        "packDifficulty": 0.7,
+        "teamsAnsweredPercent": 97.44
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "theme": "nature",
+      "en": {
+        "question": "Staying in a luxury ice hotel room, a heroine of a book thinks that IT is a screensaver. What is IT?",
+        "answer": "the Northern Lights",
+        "accept": [
+          "aurora",
+          "aurora borealis"
+        ],
+        "comment": "The walls of an ice hotel are transparent, and such hotels are built far in the north.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Находясь в роскошном номере ледяного отеля, героиня одного произведения предполагает, что ОНО — скринсейвер. Назовите ЕГО двумя словами.",
+        "answer": "северное сияние",
+        "accept": "полярное сияние",
+        "comment": "стены и потолок номера ледяного отеля прозрачны. Ледяные отели строят в полярной зоне."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 449976,
+        "questionUrl": "https://gotquestions.online/question/449976",
+        "packId": 7064,
+        "packTitle": "B-52: S01E10.",
+        "packUrl": "https://gotquestions.online/pack/7064",
+        "numberInPack": 11,
+        "packDifficulty": 1.2,
+        "teamsAnsweredPercent": 83.95
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "theme": "science / humour",
+      "en": {
+        "question": "In a cartoon, an assistant tells an astronomer bad news: he hasn't discovered dark matter in space, he simply forgot to take IT off. What is IT?",
+        "answer": "the lens cap",
+        "accept": [
+          "telescope cap",
+          "lid"
+        ],
+        "comment": "Everything looks dark through a closed telescope.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "На карикатуре Ройстона Робертсона ассистент огорчает исследователя, сообщив, что тот на самом деле не обнаружил в космосе тёмную материю, а просто забыл снять ЕЁ. Назовите ЕЁ.",
+        "answer": "крышка телескопа",
+        "accept": "крышка линзы",
+        "comment": "учёный смотрит в телескоп, закрытый крышкой."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 450001,
+        "questionUrl": "https://gotquestions.online/question/450001",
+        "packId": 7064,
+        "packTitle": "B-52: S01E10.",
+        "packUrl": "https://gotquestions.online/pack/7064",
+        "numberInPack": 36,
+        "packDifficulty": 1.2,
+        "teamsAnsweredPercent": 100.0
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "theme": "everyday life",
+      "en": {
+        "question": "Transparent ones of THESE are popular in Tokyo: they make it easier to move through crowds and to admire cherry blossoms or skyscrapers. What are THEY?",
+        "answer": "umbrellas",
+        "accept": [],
+        "comment": "A clear umbrella doesn't block your view.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В Токио популярны прозрачные ИКСЫ, которые не только позволяют проще лавировать в толпе, но и любоваться сакурой или небоскрёбами. Назовите ИКС односложным или двухсложным словом.",
+        "answer": "зонт",
+        "accept": "зонтик",
+        "comment": "прозрачные зонты не закрывают обзор."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 450074,
+        "questionUrl": "https://gotquestions.online/question/450074",
+        "packId": 7067,
+        "packTitle": "B-52: S01E13.",
+        "packUrl": "https://gotquestions.online/pack/7067",
+        "numberInPack": 1,
+        "packDifficulty": 2.3,
+        "teamsAnsweredPercent": 93.18
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "theme": "history / food",
+      "en": {
+        "question": "The ancient Greeks loved the FIRST drink but thought the SECOND was dangerous to health, saying it made people rot from the inside. Name both drinks.",
+        "answer": "wine (first) and beer (second)",
+        "accept": [
+          "wine, beer"
+        ],
+        "comment": "Wine was the drink of Dionysus. Beer, made from fermented grain, was seen as a barbarian drink.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В отличие от ПЕРВОГО, ВТОРОЕ древние греки считали опасным для здоровья, говоря, что оно приводит к гниению людей изнутри. Назовите ПЕРВОЕ и ВТОРОЕ словами, которые различаются согласными.",
+        "answer": "вино, пиво",
+        "accept": "в любом порядке",
+        "comment": "вино в Греции считалось полезным и было связано с культом Диониса. Пиво получали брожением зерна и считали вредным."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 450076,
+        "questionUrl": "https://gotquestions.online/question/450076",
+        "packId": 7067,
+        "packTitle": "B-52: S01E13.",
+        "packUrl": "https://gotquestions.online/pack/7067",
+        "numberInPack": 3,
+        "packDifficulty": 2.3,
+        "teamsAnsweredPercent": 86.36
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "theme": "history",
+      "en": {
+        "question": "In 1617, a storm killed dozens of fishermen in the Norwegian village of Vardø. The locals quickly decided who was to blame, and IT began. What began?",
+        "answer": "a witch hunt",
+        "accept": [
+          "witch trials"
+        ],
+        "comment": "The villagers blamed the storm on witchcraft.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В 1617 году в норвежской деревне Ва́рдё из-за разразившегося шторма погибло несколько десятков рыбаков. Местные жители быстро определились с причиной произошедшего, после чего началась ОНА. Назовите ЕЁ тремя словами.",
+        "answer": "охота на ведьм",
+        "accept": "",
+        "comment": "местные решили, что это происки злых колдуний."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 449963,
+        "questionUrl": "https://gotquestions.online/question/449963",
+        "packId": 7063,
+        "packTitle": "B-52: S01E09.",
+        "packUrl": "https://gotquestions.online/pack/7063",
+        "numberInPack": 34,
+        "packDifficulty": 0.7,
+        "teamsAnsweredPercent": 83.33
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "theme": "humour",
+      "en": {
+        "question": "A man accused his wife of sending signals to her lover at a certain time of day, because her X sounded like Morse code. What is X?",
+        "answer": "snoring",
+        "accept": [
+          "snore"
+        ],
+        "comment": "At night, her snoring sounded like dots and dashes.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Джон Копли обвинил свою жену в том, что в определённое время суток та подавала сигнал любовнику, поскольку ИКС жены напоминал азбуку Морзе. Назовите ИКС односложным словом.",
+        "answer": "храп",
+        "accept": "",
+        "comment": ""
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 449947,
+        "questionUrl": "https://gotquestions.online/question/449947",
+        "packId": 7063,
+        "packTitle": "B-52: S01E09.",
+        "packUrl": "https://gotquestions.online/pack/7063",
+        "numberInPack": 18,
+        "packDifficulty": 0.7,
+        "teamsAnsweredPercent": 91.03
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "theme": "history / art",
+      "en": {
+        "question": "In medieval Italy, a priest read an Easter hymn from a long scroll and let it hang down from the pulpit as he read. So the pictures in the scroll were drawn in a special way. How?",
+        "answer": "upside down",
+        "accept": [
+          "inverted"
+        ],
+        "comment": "The text faced the priest, but the pictures had to face the people below, who didn't understand Latin.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В средневековой Италии священник по мере чтения пасхального гимна спускал свиток с амвона, поэтому иллюстрации в нём были ТАКИМИ. Какими ТАКИМИ?",
+        "answer": "перевёрнутыми",
+        "accept": "",
+        "comment": "Люди не понимали латынь на слух и следили за картинками; чтобы им было удобно, картинки рисовали перевёрнутыми относительно текста."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 450105,
+        "questionUrl": "https://gotquestions.online/question/450105",
+        "packId": 7067,
+        "packTitle": "B-52: S01E13.",
+        "packUrl": "https://gotquestions.online/pack/7067",
+        "numberInPack": 32,
+        "packDifficulty": 2.3,
+        "teamsAnsweredPercent": 89.77
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "theme": "geography",
+      "en": {
+        "question": "Some people compare IT to a white swan, others to sea shells. In which city is IT?",
+        "answer": "Sydney",
+        "accept": [],
+        "comment": "IT is the Sydney Opera House.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Некоторые люди сравнивают ЕГО с белым лебедем, а другие — с морскими ракушками. В каком городе расположен ОН?",
+        "answer": "Сидней",
+        "accept": "",
+        "comment": "он — это Сиднейский оперный театр."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 498279,
+        "questionUrl": "https://gotquestions.online/question/498279",
+        "packId": 7365,
+        "packTitle": "Пляжный Борисфен 3: Золотой берег",
+        "packUrl": "https://gotquestions.online/pack/7365",
+        "numberInPack": 11,
+        "packDifficulty": 1.8,
+        "teamsAnsweredPercent": 94.44
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "theme": "fairy tales",
+      "en": {
+        "question": "In the 16th century, a man known as the Werewolf of Bedburg was accused of kidnapping and murder. He is mentioned in a book about a famous fairy-tale heroine. Which one?",
+        "answer": "Little Red Riding Hood",
+        "accept": [],
+        "comment": "Fairy tales about wolves were warnings to keep children away from dangerous strangers.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В XVI веке мужчину по прозвищу Вервольф из Бе́дбурга обвинили в похищениях и убийствах. Этого человека упоминают в книге о литературной героине. Какой именно?",
+        "answer": "Красная Шапочка",
+        "accept": "",
+        "comment": "Сказки должны были предупредить и уберечь детей от злодеев."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 498287,
+        "questionUrl": "https://gotquestions.online/question/498287",
+        "packId": 7365,
+        "packTitle": "Пляжный Борисфен 3: Золотой берег",
+        "packUrl": "https://gotquestions.online/pack/7365",
+        "numberInPack": 19,
+        "packDifficulty": 1.8,
+        "teamsAnsweredPercent": 94.44
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "theme": "TV",
+      "en": {
+        "question": "According to one UFO researcher, the number of UFO reports went down in the early 2000s after something ended. What?",
+        "answer": "The X-Files",
+        "accept": [],
+        "comment": "When the TV series ended, fewer people were watching the sky.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "По словам Криса Па́рра, в начале ХХІ века количество сообщений об НЛО уменьшилось после окончания… чего?",
+        "answer": "«Секретные материалы»",
+        "accept": "The X-Files",
+        "comment": "после завершения сериала уменьшилось количество желающих наблюдать за небом."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 498292,
+        "questionUrl": "https://gotquestions.online/question/498292",
+        "packId": 7365,
+        "packTitle": "Пляжный Борисфен 3: Золотой берег",
+        "packUrl": "https://gotquestions.online/pack/7365",
+        "numberInPack": 24,
+        "packDifficulty": 1.8,
+        "teamsAnsweredPercent": 83.33
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q71",
+      "number": 71,
+      "theme": "history / myths",
+      "en": {
+        "question": "Ernest Hemingway's brother Leicester declared a tiny country near Jamaica and called it \"New IT\". Fittingly, a natural disaster later destroyed it. Name IT.",
+        "answer": "Atlantis",
+        "accept": [],
+        "comment": "The \"country\" was a raft. Like the legendary Atlantis, it was swallowed by the sea.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Ле́стер Хе́мингуэй назвал провозглашенное недалеко от Ямайки государство “Новая ОНА”. Символично, что позже территорию государства уничтожило стихийное бедствие. Назовите ЕЁ.",
+        "answer": "Атлантида",
+        "accept": "Atlantis",
+        "comment": "брат Эрнеста Хемингуэя Лестер построил плот, на котором жили до 6 человек. Через несколько лет штормы его уничтожили."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 498302,
+        "questionUrl": "https://gotquestions.online/question/498302",
+        "packId": 7365,
+        "packTitle": "Пляжный Борисфен 3: Золотой берег",
+        "packUrl": "https://gotquestions.online/pack/7365",
+        "numberInPack": 34,
+        "packDifficulty": 1.8,
+        "teamsAnsweredPercent": 94.44
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q72",
+      "number": 72,
+      "theme": "cinema / food",
+      "en": {
+        "question": "In a horror film, children spend a hot day in a park and become possessed. The main hero is saved because he has a certain condition. What condition?",
+        "answer": "lactose intolerance",
+        "accept": [],
+        "comment": "The children were possessed by free ice cream, which the hero couldn't eat.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В фильме ужасов после прогулки дети, побывавшие в жарком парке, становятся одержимыми. Главный герой избегает этой участи, потому что страдает ЕЮ. Назовите ЕЁ двумя словами.",
+        "answer": "непереносимость лактозы",
+        "accept": "",
+        "comment": "В фильме дети пробуют бесплатное мороженое и становятся одержимыми. Главный герой не ест мороженое."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501201,
+        "questionUrl": "https://gotquestions.online/question/501201",
+        "packId": 7414,
+        "packTitle": "Борщ-4. 50 оттенков красного.",
+        "packUrl": "https://gotquestions.online/pack/7414",
+        "numberInPack": 20,
+        "packDifficulty": 1.4,
+        "teamsAnsweredPercent": 90.2
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q73",
+      "number": 73,
+      "theme": "sport / science",
+      "en": {
+        "question": "Dennis Bergkamp is said to have made Arsenal play smarter. A journalist called his transfer to Arsenal a kind of IT. Surgeon Sergio Canavero claimed he had performed IT in 2017. What is IT?",
+        "answer": "a brain transplant",
+        "accept": [
+          "head transplant"
+        ],
+        "comment": "Bergkamp gave the team a new \"brain\".",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Утверждают, что благодаря Деннису Бергкампу «Арсенал» стал играть умнее. Майкл Кокс называет переход Бергкампа в «Арсенал» ЭТИМ. Врач Серджо Каннаверо утверждал, что в 2017 году успешно осуществил ЭТО. Назовите ЭТО двумя словами.",
+        "answer": "трансплантация мозга",
+        "accept": "трансплантация головы, пересадка мозга, пересадка головы",
+        "comment": "Деннис сразу добавил команде интеллекта. Канаверо в 2017 году объявил об успешной пересадке головы."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 499833,
+        "questionUrl": "https://gotquestions.online/question/499833",
+        "packId": 7398,
+        "packTitle": "Балтийский Бриз. Challenger XII",
+        "packUrl": "https://gotquestions.online/pack/7398",
+        "numberInPack": 21,
+        "packDifficulty": 2.6,
+        "teamsAnsweredPercent": 98.06
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q74",
+      "number": 74,
+      "theme": "sport / health",
+      "en": {
+        "question": "In an experiment by sports doctors, basketball players got two extra [BLANK] a day for several weeks, and their shooting accuracy went up by nine percent. Fill in the blank.",
+        "answer": "hours of sleep",
+        "accept": [
+          "hours sleeping"
+        ],
+        "comment": "The brain consolidates motor skills during sleep.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В ходе эксперимента, поставленного спортивными врачами, выяснилось, что у баскетболистов лишние два ПРОПУСК на протяжении нескольких недель повысили точность бросков на девять процентов. Заполните ПРОПУСК двумя словами, в которых все гласные одинаковы.",
+        "answer": "часа сна",
+        "accept": "",
+        "comment": "во сне происходит закрепление двигательных навыков."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501778,
+        "questionUrl": "https://gotquestions.online/question/501778",
+        "packId": 7426,
+        "packTitle": "Покемон-Лига: Чармандер",
+        "packUrl": "https://gotquestions.online/pack/7426",
+        "numberInPack": 3,
+        "packDifficulty": 2.4,
+        "teamsAnsweredPercent": 87.32
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q75",
+      "number": 75,
+      "theme": "travel / nature",
+      "en": {
+        "question": "Spending a night in the Mongolian steppe, a traveller wrote that drinking all the fermented mare's milk his hosts offered was as impossible as taking in all of IT with one look. Name IT.",
+        "answer": "the Milky Way",
+        "accept": [],
+        "comment": "He slept under the open sky full of stars. And the drink was milk.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Рассказывая о ночёвке в монгольской степи, Дэ́вид Хе́йфец пишет, что выпить весь предложенный хозяевами кумы́с было так же невозможно, как охватить взглядом ЕГО. Назовите ЕГО двумя словами.",
+        "answer": "Млечный путь",
+        "accept": "",
+        "comment": "Дэвид ночевал в степи под открытым небом. Кумыс — напиток на основе молока."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501808,
+        "questionUrl": "https://gotquestions.online/question/501808",
+        "packId": 7426,
+        "packTitle": "Покемон-Лига: Чармандер",
+        "packUrl": "https://gotquestions.online/pack/7426",
+        "numberInPack": 33,
+        "packDifficulty": 2.4,
+        "teamsAnsweredPercent": 91.55
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q76",
+      "number": 76,
+      "theme": "science / humour",
+      "en": {
+        "question": "During an epidemic at a military base, a doctor came to find the bacteria. At first he couldn't stain them, because the method needs IT, and the bottles labelled \"IT\" did not actually contain IT. What is IT?",
+        "answer": "alcohol",
+        "accept": [
+          "ethanol",
+          "spirit"
+        ],
+        "comment": "The soldiers had drunk the alcohol and filled the bottles with water.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Когда на одной военной базе вспыхнула эпидемия, туда прибыл доктор с целью обнаружить возбудителя. Поначалу ему не удалось окрасить бактерии для исследования, поскольку в принятом методе использовался ОН, а в ёмкостях с надписью «ОН» был вовсе не ОН. Назовите ЕГО одним словом.",
+        "answer": "спирт",
+        "accept": "",
+        "comment": "солдаты выпили спирт, а в бутылку налили воду."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501787,
+        "questionUrl": "https://gotquestions.online/question/501787",
+        "packId": 7426,
+        "packTitle": "Покемон-Лига: Чармандер",
+        "packUrl": "https://gotquestions.online/pack/7426",
+        "numberInPack": 12,
+        "packDifficulty": 2.4,
+        "teamsAnsweredPercent": 79.58
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q77",
+      "number": 77,
+      "theme": "crime / humour",
+      "en": {
+        "question": "A man told the court he fell asleep at the wheel because he had spent the whole night before WRITING cheques. What did we replace with \"writing\"?",
+        "answer": "forging",
+        "accept": [
+          "faking",
+          "counterfeiting"
+        ],
+        "comment": "Not the best excuse to give in court.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Чарльз Диджи́льо рассказал в суде, что уснул за рулем, потому что накануне всю ночь выписывал чеки. Какой глагол мы заменили?",
+        "answer": "подделывал",
+        "accept": "фальсифицировал",
+        "comment": "у подсудимого к тому же не было водительского удостоверения."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 498289,
+        "questionUrl": "https://gotquestions.online/question/498289",
+        "packId": 7365,
+        "packTitle": "Пляжный Борисфен 3: Золотой берег",
+        "packUrl": "https://gotquestions.online/pack/7365",
+        "numberInPack": 21,
+        "packDifficulty": 1.8,
+        "teamsAnsweredPercent": 77.78
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q78",
+      "number": 78,
+      "theme": "everyday life",
+      "en": {
+        "question": "More and more young people take a short break with colleagues over a can of cola. That's why a can of cola is sometimes called a \"fridge IT\". What is IT?",
+        "answer": "cigarette",
+        "accept": [],
+        "comment": "For Gen Z, a cold can of Diet Coke replaced the smoking break.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В последние годы всё больше молодых людей любят неформально поболтать с коллегами за баночкой колы. Из-за этого банку колы иногда стали называть НЕЙ из холодильника. Назовите ЕЕ.",
+        "answer": "сигарета",
+        "accept": "",
+        "comment": "Зумеры называют банку колы fridge cigarette – повод ненадолго отвлечься от работы."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 501205,
+        "questionUrl": "https://gotquestions.online/question/501205",
+        "packId": 7414,
+        "packTitle": "Борщ-4. 50 оттенков красного.",
+        "packUrl": "https://gotquestions.online/pack/7414",
+        "numberInPack": 24,
+        "packDifficulty": 1.4,
+        "teamsAnsweredPercent": 84.31
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q79",
+      "number": 79,
+      "theme": "cinema",
+      "en": {
+        "question": "In a film, a little girl sees a hitman's face, but he refuses to kill a child. In this scene, a ceiling lamp above his head looks like IT. What is IT?",
+        "answer": "a halo",
+        "accept": [],
+        "comment": "A glowing ring above his head: the killer does a saintly thing.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В фильме Брайана Фу́ллера девочка видела лицо киллера, но тот отказывается убивать ребенка. В этой сцене люстра напоминает ЕГО. Назовите ЕГО.",
+        "answer": "нимб",
+        "accept": "",
+        "comment": "люстра светится и находится наверху. Киллер совершает добрый поступок."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 498285,
+        "questionUrl": "https://gotquestions.online/question/498285",
+        "packId": 7365,
+        "packTitle": "Пляжный Борисфен 3: Золотой берег",
+        "packUrl": "https://gotquestions.online/pack/7365",
+        "numberInPack": 17,
+        "packDifficulty": 1.8,
+        "teamsAnsweredPercent": 88.89
+      },
+      "media": null,
+      "batch": 2
+    },
+    {
+      "id": "q80",
+      "number": 80,
+      "theme": "cinema / design",
+      "en": {
+        "question": "A furniture company made a sofa with a pressed-in human shape, and its description mentions an X man. The heroine of a film throws paint at an X man. What did we replace with X?",
+        "answer": "invisible",
+        "accept": [
+          "transparent"
+        ],
+        "comment": "The sofa looks as if an invisible man is sitting on it. In \"The Invisible Man\" (2020), paint makes the villain visible.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Компания Barcelona Design выпустила мебель с вдавленным силуэтом, в описании которой упоминается ТАКОЙ человек. Героиня одного фильма выплескивает краску на ТАКОГО человека. Что мы заменили словом ТАКОЙ?",
+        "answer": "невидимый",
+        "accept": "прозрачный",
+        "comment": "силуэт создаёт впечатление присутствия человека. Героиня фильма «Человек-невидимка» (2020) находит способ увидеть прозрачного человека."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 498295,
+        "questionUrl": "https://gotquestions.online/question/498295",
+        "packId": 7365,
+        "packTitle": "Пляжный Борисфен 3: Золотой берег",
+        "packUrl": "https://gotquestions.online/pack/7365",
+        "numberInPack": 27,
+        "packDifficulty": 1.8,
+        "teamsAnsweredPercent": 83.33
+      },
+      "media": null,
+      "batch": 2
     }
   ],
-  "_note": "Candidate pool of 40. Fill 'rounds' with lists of question ids, e.g. [{\"title\":\"Round 1\",\"questions\":[\"q01\",...8],\"spares\":[\"q09\",\"q10\"]}]."
+  "_note": "Candidate pool of 80 (batch 1 = first 40, batch 2 = easier and shorter). Fill 'rounds' with lists of question ids, e.g. [{\"title\":\"Round 1\",\"questions\":[\"q01\",...8],\"spares\":[\"q09\",\"q10\"]}]."
 };
