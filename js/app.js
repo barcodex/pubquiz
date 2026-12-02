@@ -67,7 +67,61 @@
     };
   }
 
+  // The question-selection format: a flat pool of questions
+  // ({id, en:{question, answer, accept, comment}, source:{questionUrl}, media})
+  // plus rounds that list question ids. Convert it to the app's own format.
+  function fromPool(d) {
+    var byId = {};
+    d.questions.forEach(function (q) { byId[q.id] = q; });
+    function conv(id) {
+      var q = byId[id];
+      if (!q) throw new Error("Unknown question id “" + id + "” in rounds.");
+      var en = q.en || {};
+      var out = {
+        id: q.id,
+        text: en.question,
+        answer: en.answer,
+        accept: en.accept,
+        comment: en.comment,
+        hostNote: en.hostNote,
+        source: q.source && (q.source.questionUrl || q.source.packUrl)
+      };
+      var m = q.media;
+      if (typeof m === "string") out.image = m;
+      else if (m && typeof m === "object") {
+        out.image = m.image || m.url || m.src;
+        out.handout = m.handout || m.text;
+        out.answerImage = m.answerImage;
+      }
+      return out;
+    }
+    var rounds = (d.rounds || []).filter(function (r) { return r.questions && r.questions.length; });
+    if (!rounds.length) {
+      // Nothing picked yet: show the whole pool as one round to preview it.
+      rounds = [{ title: "All candidates", questions: d.questions.map(function (q) { return q.id; }), spares: [] }];
+    }
+    var settingsIn = d.settings || {};
+    var st = Object.assign({}, settingsIn);
+    if (settingsIn.graceAfterEndSeconds !== undefined) st.answerWritingSeconds = settingsIn.graceAfterEndSeconds;
+    return {
+      title: d.quizTitle || (d.rounds && d.rounds.length ? d.title : "Pub Quiz"),
+      subtitle: d.subtitle || (d.rounds && d.rounds.length ? "" : "Candidate questions preview"),
+      settings: st,
+      rounds: rounds.map(function (r) {
+        return {
+          title: r.title,
+          subtitle: r.subtitle,
+          questions: r.questions.map(conv),
+          spares: (r.spares || []).map(conv)
+        };
+      })
+    };
+  }
+
   function useData(d, keepPosition) {
+    if (d && Array.isArray(d.questions) && !(d.rounds || []).some(function (r) { return r.questions && typeof r.questions[0] === "object"; })) {
+      d = fromPool(d);
+    }
     data = validate(d);
     settings = Object.assign({}, DEFAULT_SETTINGS, data.settings || {});
     document.title = data.title || "Pub Quiz";
@@ -395,7 +449,8 @@
       state.slots[ri].forEach(function (s, si) {
         var q = questionFor(ri, si);
         var isCur = cur.round === ri && cur.slot === si;
-        html += '<div class="ov-item' + (isCur ? " current" : "") + '" data-jump="' + ri + ":" + si + '">' +
+        html += '<div class="ov-item' + (isCur ? " current" : "") + '" data-jump="' + ri + ":" + si + '"' +
+          (q.hostNote ? ' title="Host note: ' + esc(q.hostNote) + '"' : "") + ">" +
           '<span class="n">' + (si + 1) + (s.kind === "spare" ? "*" : "") + "</span>" +
           '<span class="t">' + esc(q.text || q.handout || "(image)") + "</span>" +
           '<span class="a">' + esc(q.answer) + "</span></div>";

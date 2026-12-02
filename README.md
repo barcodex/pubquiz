@@ -45,9 +45,49 @@ before the game starts to check the speakers.
 
 ## Questions file
 
-Questions live in [`questions.js`](questions.js). It is plain JSON assigned to
-`window.QUIZ_DATA` so that the app works when opened straight from disk. You can
-also drag a `.json` file with the same structure onto the page to load it.
+Questions live in [`questions.js`](questions.js): plain JSON assigned to
+`window.QUIZ_DATA`, so the app works when opened straight from disk. You can
+also drag a `.json` file onto the page to load it instead.
+
+To turn a JSON file into `questions.js`:
+
+```sh
+(printf 'window.QUIZ_DATA = '; cat candidates.json; printf ';\n') > questions.js
+```
+
+Two formats are accepted.
+
+### 1. Question pool (from the question selection)
+
+This is the format of `candidates.json`. Questions are a flat list, and rounds
+refer to them by `id`:
+
+```js
+{
+  "title": "…",
+  "settings": { "discussionSeconds": 60, "warningBeforeEndSeconds": 10, "graceAfterEndSeconds": 10 },
+  "rounds": [
+    { "title": "Round 1", "questions": ["q01", "q05", …8 ids], "spares": ["q09", "q12"] }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "en": { "question": "…", "answer": "…", "accept": ["…"], "comment": "…", "hostNote": "…" },
+      "ru": { … },                                   // ignored by the app
+      "source": { "questionUrl": "https://gotquestions.online/question/…" },
+      "media": null                                  // or "images/q01.jpg", or {"image": "…"} / {"handout": "text"}
+    }
+  ]
+}
+```
+
+While `rounds` is empty, the app shows all questions as one
+"All candidates" round, which is handy for previewing them. `hostNote` is not
+shown on screen; it appears as a tooltip in the question list (`Q`).
+
+### 2. Rounds with full questions
+
+The original format, see [`examples/sample-questions.js`](examples/sample-questions.js):
 
 ```js
 window.QUIZ_DATA = {
