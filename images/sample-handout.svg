@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" rx="16" fill="#f4ead5"/>
+  <g font-family="Georgia, serif" font-size="64" fill="#3b2a1a" text-anchor="middle">
+    <text x="100" y="140">1</text><text x="200" y="140">1</text><text x="300" y="140">2</text>
+  </g>
+  <text x="200" y="210" font-family="Georgia, serif" font-size="22" fill="#7a5c3e" text-anchor="middle">What comes next?</text>
+</svg>

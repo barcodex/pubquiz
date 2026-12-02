@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pub Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="stage" aria-live="polite"></main>
+
+  <div id="statusbar">
+    <span id="status-left"></span>
+    <span id="status-right"></span>
+  </div>
+
+  <div id="overlay" hidden>
+    <div class="panel" role="dialog" aria-label="Questions">
+      <header>
+        <h2>Questions</h2>
+        <span class="hint">Click a question to jump to it. Click a spare to put it in place of the current question.</span>
+      </header>
+      <div id="overview"></div>
+      <h2>Keys</h2>
+      <table class="keys">
+        <tr><td><kbd>Space</kbd></td><td>Start timer → show answer → next question</td></tr>
+        <tr><td><kbd>←</kbd> / <kbd>Backspace</kbd></td><td>Go back one screen</td></tr>
+        <tr><td><kbd>→</kbd></td><td>Go forward one screen (without the timer)</td></tr>
+        <tr><td><kbd>P</kbd></td><td>Pause / resume the timer</td></tr>
+        <tr><td><kbd>R</kbd></td><td>Reset the timer</td></tr>
+        <tr><td><kbd>M</kbd></td><td>Sound on / off</td></tr>
+        <tr><td><kbd>T</kbd></td><td>Test the sound signals</td></tr>
+        <tr><td><kbd>F</kbd></td><td>Full screen</td></tr>
+        <tr><td><kbd>Q</kbd> / <kbd>Esc</kbd></td><td>Open / close this list</td></tr>
+      </table>
+      <p class="hint">Load another question file: drop a <code>.json</code> file anywhere on the page.</p>
+    </div>
+  </div>
+
+  <div id="dropzone" hidden>Drop the questions file here</div>
+
+  <script src="questions.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+:root {
+  --bg: #14110f;
+  --bg-2: #1f1a16;
+  --panel: #2a231d;
+  --text: #f5ecdc;
+  --muted: #b5a68f;
+  --accent: #e8b04b;
+  --warn: #f08a3c;
+  --danger: #e5534b;
+  --ok: #7cc47f;
+  --font: "Georgia", "Times New Roman", serif;
+  --ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: radial-gradient(ellipse at top, var(--bg-2), var(--bg) 70%);
+  color: var(--text);
+  font-family: var(--font);
+  overflow: hidden;
+}
+
+#stage {
+  position: absolute;
+  inset: 0 0 2.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3vh 6vw;
+  text-align: center;
+}
+
+/* ---------- title / round / end screens ---------- */
+.big-title {
+  font-size: clamp(3rem, 9vw, 9rem);
+  margin: 0;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+}
+.subtitle {
+  font-size: clamp(1.2rem, 2.6vw, 2.4rem);
+  color: var(--muted);
+  margin-top: 1.5rem;
+}
+.press-space {
+  position: absolute;
+  bottom: 4vh;
+  font-family: var(--ui);
+  font-size: 1rem;
+  color: var(--muted);
+  opacity: 0.7;
+}
+
+/* ---------- question & answer ---------- */
+.q-head {
+  position: absolute;
+  top: 3vh;
+  left: 4vw;
+  right: 4vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--ui);
+  color: var(--muted);
+  font-size: clamp(1rem, 1.8vw, 1.6rem);
+}
+.q-head .num {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 2.8vw, 2.6rem);
+}
+.q-body {
+  display: flex;
+  gap: 4vw;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1600px;
+  margin-top: 4vh;
+}
+.q-text {
+  font-size: var(--q-size, clamp(1.6rem, 3.2vw, 3.4rem));
+  line-height: 1.35;
+  text-align: left;
+  white-space: pre-line;
+  max-width: 60ch;
+}
+.q-image {
+  max-width: 40vw;
+  max-height: 55vh;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  background: #fff;
+}
+.q-body.image-only .q-image { max-width: 80vw; max-height: 60vh; }
+.handout {
+  font-size: clamp(1.4rem, 2.6vw, 2.6rem);
+  background: #f4ead5;
+  color: #2a1d10;
+  padding: 1.2em 1.6em;
+  border-radius: 12px;
+  white-space: pre-line;
+  text-align: left;
+}
+
+/* timer */
+.timer {
+  margin-top: 4vh;
+  font-family: var(--ui);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  user-select: none;
+  cursor: pointer;
+}
+.timer .clock {
+  font-size: clamp(3rem, 8vw, 7rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.timer .bar {
+  width: min(70vw, 900px);
+  height: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.timer .bar > div {
+  height: 100%;
+  width: 100%;
+  background: var(--accent);
+  transform-origin: left center;
+}
+.timer .label {
+  font-size: clamp(1rem, 1.8vw, 1.6rem);
+  color: var(--muted);
+  min-height: 1.4em;
+}
+.timer.idle .clock { color: var(--muted); }
+.timer.running .clock { color: var(--text); }
+.timer.warning .clock { color: var(--warn); }
+.timer.warning .bar > div { background: var(--warn); }
+.timer.writing .clock { color: var(--danger); }
+.timer.writing .bar > div { background: var(--danger); }
+.timer.writing .label { color: var(--danger); font-weight: 700; }
+.timer.done .clock { color: var(--danger); }
+.timer.done .label { color: var(--text); font-weight: 700; }
+.timer.paused .clock { opacity: 0.45; }
+
+.compact .q-text { font-size: clamp(1.2rem, 2vw, 2rem); }
+
+/* answer screen */
+.answer-label {
+  font-family: var(--ui);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: clamp(1rem, 1.6vw, 1.4rem);
+}
+.answer {
+  font-size: clamp(2.6rem, 7vw, 7rem);
+  color: var(--ok);
+  margin: 0.5rem 0 1.5rem;
+  line-height: 1.1;
+}
+.accept {
+  font-size: clamp(1.1rem, 2vw, 1.8rem);
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+.comment {
+  font-size: clamp(1.2rem, 2.2vw, 2rem);
+  line-height: 1.4;
+  max-width: 60ch;
+  white-space: pre-line;
+}
+.meta {
+  margin-top: 2rem;
+  font-family: var(--ui);
+  font-size: 0.95rem;
+  color: var(--muted);
+  word-break: break-all;
+}
+.meta a { color: var(--muted); }
+.answer-image { max-height: 35vh; max-width: 60vw; border-radius: 12px; margin-bottom: 1.5rem; }
+
+/* ---------- status bar ---------- */
+#statusbar {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 2.5rem;
+  padding: 0 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--ui);
+  font-size: 0.85rem;
+  color: var(--muted);
+  opacity: 0.55;
+}
+
+/* ---------- overlay ---------- */
+#overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+#overlay[hidden] { display: none; }
+#overlay .panel {
+  background: var(--panel);
+  width: min(1000px, 92vw);
+  max-height: 88vh;
+  overflow: auto;
+  padding: 1.5rem 2rem;
+  border-radius: 14px;
+  font-family: var(--ui);
+  text-align: left;
+}
+#overlay h2 { margin: 1rem 0 0.5rem; color: var(--accent); font-size: 1.2rem; }
+#overlay header h2 { margin-top: 0; }
+.hint { color: var(--muted); font-size: 0.9rem; }
+.ov-round h3 { margin: 1rem 0 0.4rem; font-size: 1rem; }
+.ov-item {
+  display: flex;
+  gap: 0.8rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.92rem;
+}
+.ov-item:hover { background: rgba(255, 255, 255, 0.08); }
+.ov-item.current { background: rgba(232, 176, 75, 0.2); }
+.ov-item .n { color: var(--accent); min-width: 3.2em; font-weight: 700; }
+.ov-item .t { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ov-item .a { color: var(--ok); white-space: nowrap; }
+.ov-item.spare .n { color: var(--muted); }
+.ov-item.replaced { opacity: 0.45; text-decoration: line-through; }
+table.keys td { padding: 0.2rem 1rem 0.2rem 0; }
+kbd {
+  background: #3a3029;
+  border: 1px solid #55473b;
+  border-radius: 4px;
+  padding: 0.05rem 0.4rem;
+  font-family: var(--ui);
+}
+
+#dropzone {
+  position: fixed;
+  inset: 2rem;
+  border: 4px dashed var(--accent);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ui);
+  font-size: 2rem;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 20;
+}
+#dropzone[hidden] { display: none; }
+
+.error {
+  font-family: var(--ui);
+  color: var(--danger);
+  font-size: 1.4rem;
+  max-width: 60ch;
+}
