@@ -8,8 +8,35 @@
   --warn: #f08a3c;
   --danger: #e5534b;
   --ok: #7cc47f;
+  --track: rgba(255, 255, 255, 0.1);
+  --hover: rgba(255, 255, 255, 0.08);
+  --current: rgba(232, 176, 75, 0.2);
+  --shadow: rgba(0, 0, 0, 0.5);
+  --backdrop: rgba(0, 0, 0, 0.75);
+  --kbd-bg: #3a3029;
+  --kbd-line: #55473b;
   --font: "Georgia", "Times New Roman", serif;
   --ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Light theme for bright rooms: switch with the L key or the button in the status bar */
+:root[data-theme="light"] {
+  --bg: #f3ece0;
+  --bg-2: #fffaf1;
+  --panel: #fffaf1;
+  --text: #221a12;
+  --muted: #6e604f;
+  --accent: #a8620a;
+  --warn: #c25e0c;
+  --danger: #c22d24;
+  --ok: #2c7a35;
+  --track: rgba(0, 0, 0, 0.1);
+  --hover: rgba(0, 0, 0, 0.06);
+  --current: rgba(168, 98, 10, 0.15);
+  --shadow: rgba(60, 40, 10, 0.25);
+  --backdrop: rgba(40, 30, 20, 0.45);
+  --kbd-bg: #efe5d3;
+  --kbd-line: #cdbd9f;
 }
 
 * { box-sizing: border-box; }
@@ -93,7 +120,7 @@ html, body {
   max-width: 40vw;
   max-height: 55vh;
   border-radius: 12px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 10px 40px var(--shadow);
   background: #fff;
 }
 .q-body.image-only .q-image { max-width: 80vw; max-height: 60vh; }
@@ -127,7 +154,7 @@ html, body {
 .timer .bar {
   width: min(70vw, 900px);
   height: 10px;
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--track);
   border-radius: 5px;
   overflow: hidden;
 }
@@ -189,6 +216,14 @@ html, body {
 }
 .meta a { color: var(--muted); }
 .answer-image { max-height: 35vh; max-width: 60vw; border-radius: 12px; margin-bottom: 1.5rem; }
+.answer-layout { display: flex; align-items: center; justify-content: center; gap: 4vw; width: 100%; max-width: 1600px; margin-top: 4vh; }
+.answer-layout .answer-text { flex: 1 1 0; min-width: 0; text-align: left; }
+.answer-layout .answer { font-size: clamp(2.2rem, 5.5vw, 5.5rem); }
+.answer-layout .comment { font-size: clamp(1.1rem, 1.9vw, 1.8rem); }
+.answer-figure { flex: 0 1 auto; margin: 0; display: flex; flex-direction: column; align-items: center; }
+.answer-figure[hidden] { display: none; }
+.answer-figure .answer-image { max-width: 42vw; max-height: 62vh; margin: 0; object-fit: contain; box-shadow: 0 10px 40px var(--shadow); }
+.answer-figure figcaption { margin-top: 0.5rem; font-family: var(--ui); font-size: 0.75rem; color: var(--muted); max-width: 42vw; }
 
 /* ---------- status bar ---------- */
 #statusbar {
@@ -209,7 +244,7 @@ html, body {
 #overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.75);
+  background: var(--backdrop);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -238,8 +273,8 @@ html, body {
   cursor: pointer;
   font-size: 0.92rem;
 }
-.ov-item:hover { background: rgba(255, 255, 255, 0.08); }
-.ov-item.current { background: rgba(232, 176, 75, 0.2); }
+.ov-item:hover { background: var(--hover); }
+.ov-item.current { background: var(--current); }
 .ov-item .n { color: var(--accent); min-width: 3.2em; font-weight: 700; }
 .ov-item .t { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ov-item .a { color: var(--ok); white-space: nowrap; }
@@ -247,8 +282,8 @@ html, body {
 .ov-item.replaced { opacity: 0.45; text-decoration: line-through; }
 table.keys td { padding: 0.2rem 1rem 0.2rem 0; }
 kbd {
-  background: #3a3029;
-  border: 1px solid #55473b;
+  background: var(--kbd-bg);
+  border: 1px solid var(--kbd-line);
   border-radius: 4px;
   padding: 0.05rem 0.4rem;
   font-family: var(--ui);
@@ -264,7 +299,7 @@ kbd {
   justify-content: center;
   font-family: var(--ui);
   font-size: 2rem;
-  background: rgba(0, 0, 0, 0.7);
+  background: var(--backdrop);
   z-index: 20;
 }
 #dropzone[hidden] { display: none; }
@@ -274,4 +309,15 @@ kbd {
   color: var(--danger);
   font-size: 1.4rem;
   max-width: 60ch;
+}
+
+#theme-toggle {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.1rem 0.7rem;
+  margin-left: 0.8rem;
+  cursor: pointer;
 }
