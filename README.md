@@ -33,6 +33,7 @@ Other keys:
 | `P` | pause / resume the timer |
 | `R` | reset the timer |
 | `M` | sound on / off |
+| `L` | light / dark theme (light is the default; also the button in the bottom-right corner) |
 | `T` | play the three signals (sound check before the game) |
 | `F` | full screen |
 | `Q` / `Esc` | list of all questions and spares; click to jump, or click a spare to put it in place of the current question |

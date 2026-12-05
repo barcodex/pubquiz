@@ -1,17 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pub Quiz</title>
   <link rel="stylesheet" href="css/style.css">
+  <script>try { var t = localStorage.getItem("pubquiz-theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
 </head>
 <body>
   <main id="stage" aria-live="polite"></main>
 
   <div id="statusbar">
     <span id="status-left"></span>
-    <span id="status-right"></span>
+    <span><span id="status-right"></span><button id="theme-toggle" type="button" title="Light / dark theme (L)">Dark</button></span>
   </div>
 
   <div id="overlay" hidden>
@@ -29,6 +30,7 @@
         <tr><td><kbd>P</kbd></td><td>Pause / resume the timer</td></tr>
         <tr><td><kbd>R</kbd></td><td>Reset the timer</td></tr>
         <tr><td><kbd>M</kbd></td><td>Sound on / off</td></tr>
+        <tr><td><kbd>L</kbd></td><td>Light / dark theme</td></tr>
         <tr><td><kbd>T</kbd></td><td>Test the sound signals</td></tr>
         <tr><td><kbd>F</kbd></td><td>Full screen</td></tr>
         <tr><td><kbd>Q</kbd> / <kbd>Esc</kbd></td><td>Open / close this list</td></tr>

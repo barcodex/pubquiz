@@ -532,6 +532,20 @@
     goTo(state.pos + 1);
   }
 
+  // ---------------------------------------------------------------- theme ---
+  // Light is the default (bright rooms); dark suits a dim venue or a projector.
+  var themeButton = document.getElementById("theme-toggle");
+  function setTheme(t) {
+    document.documentElement.setAttribute("data-theme", t);
+    try { localStorage.setItem("pubquiz-theme", t); } catch (e) { /* ignore */ }
+    if (themeButton) themeButton.textContent = t === "light" ? "Dark" : "Light";
+  }
+  function toggleTheme() {
+    setTheme(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light");
+  }
+  setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light");
+  if (themeButton) themeButton.addEventListener("click", function () { toggleTheme(); themeButton.blur(); });
+
   document.addEventListener("keydown", function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     var k = e.key;
@@ -556,6 +570,8 @@
         break;
       case "m": case "M":
         soundOn = !soundOn; updateStatus(); break;
+      case "l": case "L":
+        toggleTheme(); break;
       case "t": case "T":
         ctx();
         signals.warning();
