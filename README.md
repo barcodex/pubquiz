@@ -128,3 +128,16 @@ A question:
 \* A question needs at least one of `text`, `image` or `handout`.
 
 Put pictures in the `images/` folder.
+
+## Scoreboard (`results/`)
+
+`results/index.html` is a separate score sheet for the host: teams as rows, questions grouped by round as columns,
+tap a cell to count an answer. Round totals, grand totals and standings update automatically. Rounds and questions
+per round are configurable. Everything is kept in the browser's `localStorage`, so it survives a page reload
+(but stays on that one device). On GitHub Pages it is at `/pubquiz/results/`.
+
+## Answer pictures
+
+A pool question can carry `media: {answerImage, answerImageCredit}`. The answer screen then shows the picture on the
+left with its credit underneath. The current pictures are hotlinked from Wikimedia Commons (free licences, credited
+on screen), so they need internet at the venue; without it the answer screen simply shows text only.

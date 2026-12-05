@@ -208,7 +208,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 43.98
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/a/a8/White_House.gov_404_error_1-20-09.JPG",
+        "answerImageCredit": "whitehouse.gov 404 page, 2009 · Public domain · Wikimedia Commons"
+      },
       "batch": 1
     },
     {
@@ -1207,7 +1210,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.9,
         "teamsAnsweredPercent": 64.44
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Grand_ole_opry_1999.jpg",
+        "answerImageCredit": "Grand Ole Opry · Larry D. Moore · CC BY 4.0 · Wikimedia Commons"
+      },
       "batch": 1
     },
     {
@@ -1241,7 +1247,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.9,
         "teamsAnsweredPercent": 57.78
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Domestic_Goat_Portrait_%28aka%29.jpg/1280px-Domestic_Goat_Portrait_%28aka%29.jpg",
+        "answerImageCredit": "André Karwath · CC BY-SA 2.5 · Wikimedia Commons"
+      },
       "batch": 1
     },
     {
@@ -1272,7 +1281,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.9,
         "teamsAnsweredPercent": 66.67
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Motel_Inn%2C_San_Luis_Obispo%2C_Cal.%2C_U._S._101%2C_North_City_Limits_%2880459%29.jpg/1280px-Motel_Inn%2C_San_Luis_Obispo%2C_Cal.%2C_U._S._101%2C_North_City_Limits_%2880459%29.jpg",
+        "answerImageCredit": "Motel Inn, San Luis Obispo · Tichnor Brothers postcard · Public domain · Wikimedia Commons"
+      },
       "batch": 1
     },
     {
@@ -1338,7 +1350,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.6,
         "teamsAnsweredPercent": 96.15
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Pecten_maximus_02.jpg/1280px-Pecten_maximus_02.jpg",
+        "answerImageCredit": "H. Zell · CC BY-SA 3.0 · Wikimedia Commons"
+      },
       "batch": 1
     },
     {
@@ -1403,7 +1418,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.1,
         "teamsAnsweredPercent": 98.21
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Photinus_pyralis_Firefly_3.jpg",
+        "answerImageCredit": "art farmer · CC BY-SA 2.0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -1434,7 +1452,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.1,
         "teamsAnsweredPercent": 87.5
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bela_Lugosi_as_Dracula%2C_anonymous_photograph_from_1931%2C_Universal_Studios.jpg",
+        "answerImageCredit": "Bela Lugosi as Dracula, 1931 · Public domain · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -1467,7 +1488,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.4,
         "teamsAnsweredPercent": 94.74
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Panthera_leo_yawn_%28Kgalagadi%2C_2012%29.jpg/1280px-Panthera_leo_yawn_%28Kgalagadi%2C_2012%29.jpg",
+        "answerImageCredit": "Yathin S Krishnappa · CC BY-SA 3.0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -1565,7 +1589,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.4,
         "teamsAnsweredPercent": 100.0
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/6/65/Pinocchio.jpg",
+        "answerImageCredit": "Enrico Mazzanti, 1883 · Public domain · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -1596,7 +1623,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.9,
         "teamsAnsweredPercent": 95.24
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/6/67/The_Boy_Who_Cried_Wolf_-_Project_Gutenberg_etext_19994.jpg",
+        "answerImageCredit": "Project Gutenberg · Public domain · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -1822,7 +1852,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.8,
         "teamsAnsweredPercent": 83.33
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sediment_off_the_Yucatan_Peninsula.jpg/1280px-Sediment_off_the_Yucatan_Peninsula.jpg",
+        "answerImageCredit": "Yucatán Peninsula · NASA · Public domain · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -1853,7 +1886,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.8,
         "teamsAnsweredPercent": 85.42
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Bar_headed_Goose_in_flight.jpg/1280px-Bar_headed_Goose_in_flight.jpg",
+        "answerImageCredit": "Bar-headed goose · Phadke09 · CC BY-SA 4.0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -1918,7 +1954,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.4,
         "teamsAnsweredPercent": 89.47
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Larbi_Benbarek_-_2.jpg",
+        "answerImageCredit": "Larbi Benbarek · Public domain · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -1951,7 +1990,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.4,
         "teamsAnsweredPercent": 73.68
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Portrait_of_Niccol%C3%B2_Paganini_Met_DP886016.jpg/1280px-Portrait_of_Niccol%C3%B2_Paganini_Met_DP886016.jpg",
+        "answerImageCredit": "Luigi Calamatta · The Met · CC0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -2050,7 +2092,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.2,
         "teamsAnsweredPercent": 83.95
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg/1280px-Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg",
+        "answerImageCredit": "US Air Force / Joshua Strang · Public domain · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -2084,7 +2129,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.2,
         "teamsAnsweredPercent": 100.0
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Telescope_and_Venus._Amateur_astronomers_%28Astrofili_Frentani_group%29_in_Lanciano%2C_Italy.jpg/1280px-Telescope_and_Venus._Amateur_astronomers_%28Astrofili_Frentani_group%29_in_Lanciano%2C_Italy.jpg",
+        "answerImageCredit": "Cats' photos · CC0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -2115,7 +2163,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.3,
         "teamsAnsweredPercent": 93.18
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/People_with_transparent_umbrellas_in_D%C5%8Dtonbori%2C_Osaka%2C_2016.jpg/1280px-People_with_transparent_umbrellas_in_D%C5%8Dtonbori%2C_Osaka%2C_2016.jpg",
+        "answerImageCredit": "DimiTalen · CC0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -2214,7 +2265,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 0.7,
         "teamsAnsweredPercent": 91.03
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Lafayette_99-25603_Code_Oscillator_with_Morse_Code_key_-_Fort_Devens_Museum_-_DSC07180.JPG/1280px-Lafayette_99-25603_Code_Oscillator_with_Morse_Code_key_-_Fort_Devens_Museum_-_DSC07180.JPG",
+        "answerImageCredit": "Morse code key · Daderot · CC0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -2278,7 +2332,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 1.8,
         "teamsAnsweredPercent": 94.44
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/1280px-Sydney_Opera_House_-_Dec_2008.jpg",
+        "answerImageCredit": "Diliff · CC BY-SA 3.0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {
@@ -2468,7 +2525,10 @@ window.QUIZ_DATA = {
         "packDifficulty": 2.4,
         "teamsAnsweredPercent": 87.32
       },
-      "media": null,
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Wisconsin_vs._Milwaukee_women%27s_basketball_2022_33_%28free_throw%29.jpg/1280px-Wisconsin_vs._Milwaukee_women%27s_basketball_2022_33_%28free_throw%29.jpg",
+        "answerImageCredit": "Michael Barera · CC BY-SA 4.0 · Wikimedia Commons"
+      },
       "batch": 2
     },
     {

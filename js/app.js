@@ -92,6 +92,7 @@
         out.image = m.image || m.url || m.src;
         out.handout = m.handout || m.text;
         out.answerImage = m.answerImage;
+        out.answerImageCredit = m.answerImageCredit;
       }
       return out;
     }
@@ -358,13 +359,21 @@
       case "answer":
         var qa = questionFor(screen.round, screen.slot);
         var accept = Array.isArray(qa.accept) ? qa.accept : (qa.accept ? [qa.accept] : []);
-        html = header(screen) +
-          (qa.answerImage ? '<img class="answer-image" src="' + esc(qa.answerImage) + '" alt="">' : "") +
-          '<div class="answer-label">Answer</div>' +
+        var answerText = '<div class="answer-label">Answer</div>' +
           '<div class="answer">' + esc(qa.answer) + "</div>" +
           (accept.length ? '<div class="accept">Also accepted: ' + accept.map(esc).join(", ") + "</div>" : "") +
-          (qa.comment ? '<div class="comment">' + esc(qa.comment) + "</div>" : "") +
-          meta(qa);
+          (qa.comment ? '<div class="comment">' + esc(qa.comment) + "</div>" : "");
+        if (qa.answerImage) {
+          // Picture on the left, answer and comment on the right. If the picture can't load
+          // (no internet at the venue), its figure hides and the text takes the whole screen.
+          html = header(screen) +
+            '<div class="answer-layout"><figure class="answer-figure">' +
+            '<img class="answer-image" src="' + esc(qa.answerImage) + '" alt="" onerror="this.parentNode.hidden=true">' +
+            (qa.answerImageCredit ? '<figcaption>' + esc(qa.answerImageCredit) + '</figcaption>' : "") +
+            '</figure><div class="answer-text">' + answerText + '</div></div>' + meta(qa);
+        } else {
+          html = header(screen) + answerText + meta(qa);
+        }
         break;
 
       case "roundEnd":

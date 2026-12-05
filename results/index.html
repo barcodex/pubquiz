@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quiz Scoreboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a host's scoresheet used live at the pub
+   IDEA the paper scoresheet a quiz master keeps: rows of teams, ticks per question, ringed totals
+   PICTURE the grid itself, with standings strip above it
+   COLOUR white ground, ink, green ticks, amber round totals
+   TYPE Inter throughout, heavy figures
+   LAYOUT standings strip on top, then the full-width grid; phone: grid scrolls sideways with names pinned */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16181b,#eceef0);--muted:light-dark(#646a73,#9aa1ab);--line:light-dark(#e1e4e8,#2c3036);--soft:light-dark(#f5f6f8,#1b1e22);--tick:light-dark(#1d8a4a,#43c27a);--tickbg:light-dark(#e4f4ea,#173826);--sum:light-dark(#b26a00,#f0a73a);--sumbg:light-dark(#fff4e0,#33260f);--danger:light-dark(#c0362c,#ef6a5f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+@media(max-width:600px){th.team,td.team{min-width:110px;max-width:130px;padding:0 6px}h1{font-size:26px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:20px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+header.band{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-bottom:8px}
+h1{font-size:32px;line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer;min-height:40px}
+button:hover{background:var(--soft)}
+button.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.danger{color:var(--danger);border-color:var(--danger)}
+.status{font-size:13px;color:var(--muted)}
+.standings{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px}
+.pill{flex:0 0 auto;border:1px solid var(--line);border-radius:14px;padding:10px 14px;min-width:120px;background:var(--soft)}
+.pill .pl{font-size:13px;color:var(--muted)}
+.pill .nm{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:180px}
+.pill .pt{font-size:28px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.pill.first{border-color:var(--sum);background:var(--sumbg)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums;min-width:100%}
+th,td{border-bottom:1px solid var(--line);text-align:center;padding:0;height:44px}
+thead th{font-size:13px;color:var(--muted);font-weight:600;background:var(--bg);padding:6px 4px}
+thead tr:first-child th{border-bottom:none;color:var(--ink);font-size:14px}
+th.team,td.team{position:sticky;left:0;z-index:1;background:var(--bg);text-align:left;padding:0 10px;min-width:140px;max-width:220px;border-right:1px solid var(--line)}
+td.team input{width:100%;border:none;background:transparent;color:var(--ink);font:inherit;font-weight:600;padding:8px 0}
+td.team input:focus{outline:2px solid var(--tick);border-radius:4px}
+td.q{min-width:40px;cursor:pointer;user-select:none}
+td.q span{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;border:1px dashed var(--line);color:transparent;font-weight:800}
+td.q.on span{background:var(--tickbg);border:1px solid var(--tick);color:var(--tick)}
+td.q:hover span{border-color:var(--tick)}
+td.rs,th.rs{background:var(--sumbg);color:var(--sum);font-weight:800;min-width:48px}
+td.tot,th.tot{font-weight:800;font-size:18px;min-width:56px;background:var(--soft)}
+th.rstart,td.rstart{border-left:2px solid var(--line)}
+td.del button{border:none;min-height:0;padding:4px 10px;color:var(--muted);background:transparent}
+tfoot td{color:var(--muted);font-size:13px}
+.add{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.add input{font:inherit;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);flex:1 1 200px}
+.settings{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.settings label{display:flex;flex-direction:column;font-size:13px;color:var(--muted);gap:4px}
+.settings input{font:inherit;font-size:16px;width:90px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.confirm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;padding:10px 14px;border:1px solid var(--danger);border-radius:12px}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+.hint{font-size:13px;color:var(--muted);margin:8px 0 0}
+</style>
+</head>
+<body>
+<header class="band">
+  <h1>Quiz Scoreboard</h1>
+  <div class="tools">
+    <button id="bSettings" type="button">Туры и вопросы</button>
+    <button id="bReset" type="button" class="danger">Обнулить ответы</button>
+  </div>
+</header>
+
+<section class="band" style="padding-top:4px">
+  <div class="standings" id="standings"></div>
+  <div class="settings" id="settings" hidden>
+    <label>Туров<input id="sRounds" type="number" min="1" max="10" inputmode="numeric"></label>
+    <label>Вопросов в туре<input id="sPer" type="number" min="1" max="30" inputmode="numeric"></label>
+    <button id="sApply" type="button" class="primary">Применить</button>
+    <span class="hint" style="margin:0">Отметки за вопросы, которые остались в таблице, сохраняются.</span>
+  </div>
+  <div class="confirm" id="confirm" hidden>
+    <span>Стереть все отметки? Команды останутся.</span>
+    <button id="cYes" type="button" class="danger">Да, обнулить</button>
+    <button id="cNo" type="button">Отмена</button>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="scroll"><table id="grid"></table></div>
+  <form class="add" id="addForm">
+    <input id="newTeam" placeholder="Название команды" autocomplete="off" maxlength="40">
+    <button type="submit" class="primary">Добавить команду</button>
+  </form>
+  <p class="hint">Результаты хранятся в этом браузере и переживают перезагрузку страницы. Нажмите на клетку, чтобы засчитать ответ, и ещё раз, чтобы снять отметку. Название команды можно исправить прямо в таблице. <span id="saveState" class="status"></span></p>
+</section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const LS = 'pubquiz-scores-v1';
+const blank = () => ({rounds: 2, perRound: 8, teams: [], marks: {}});
+let state = blank();
+try { const s = JSON.parse(localStorage.getItem(LS)); if (s && s.teams) state = s; } catch (e) {}
+let docRef = null, saveTimer = null, saving = false, pending = false;
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const key = (r, q) => r + '-' + q;
+const mark = (t, r, q) => !!(state.marks[t] && state.marks[t][key(r, q)]);
+const roundSum = (t, r) => { let s = 0; for (let q = 0; q < state.perRound; q++) if (mark(t, r, q)) s++; return s; };
+const total = t => { let s = 0; for (let r = 0; r < state.rounds; r++) s += roundSum(t, r); return s; };
+
+function persist() {
+  try { localStorage.setItem(LS, JSON.stringify(state)); } catch (e) {}
+  if (!docRef) return;
+  clearTimeout(saveTimer);
+  $('saveState').textContent = 'Сохраняю…';
+  saveTimer = setTimeout(flush, 400);
+}
+async function flush() {
+  if (saving) { pending = true; return; }
+  saving = true;
+  try { await docRef.set(JSON.parse(JSON.stringify(state))); $('saveState').textContent = 'Сохранено'; }
+  catch (e) { $('saveState').textContent = 'Не удалось сохранить на сервер (' + (e && e.code || 'ошибка') + '), данные остались в этом браузере.'; }
+  saving = false;
+  if (pending) { pending = false; flush(); }
+}
+
+function renderStandings() {
+  const el = $('standings');
+  if (!state.teams.length) { el.innerHTML = ''; return; }
+  const rows = state.teams.map(t => ({t, p: total(t.id)})).sort((a, b) => b.p - a.p);
+  let place = 0, prev = null;
+  el.innerHTML = rows.map((x, i) => {
+    if (x.p !== prev) { place = i + 1; prev = x.p; }
+    return '<div class="pill' + (place === 1 && x.p > 0 ? ' first' : '') + '"><div class="pl">' + place + ' место</div><div class="nm">' + esc(x.t.name) + '</div><div class="pt">' + x.p + '</div></div>';
+  }).join('');
+}
+
+function renderGrid() {
+  const g = $('grid');
+  if (!state.teams.length) { g.innerHTML = '<tbody><tr><td class="empty">Добавьте команды ниже, чтобы начать.</td></tr></tbody>'; renderStandings(); return; }
+  let h1 = '<tr><th class="team" rowspan="2">Команда</th>', h2 = '<tr>';
+  for (let r = 0; r < state.rounds; r++) {
+    h1 += '<th class="rstart" colspan="' + (state.perRound + 1) + '">Тур ' + (r + 1) + '</th>';
+    for (let q = 0; q < state.perRound; q++) h2 += '<th' + (q === 0 ? ' class="rstart"' : '') + '>' + (q + 1) + '</th>';
+    h2 += '<th class="rs">Σ</th>';
+  }
+  h1 += '<th class="tot rstart" rowspan="2">Итого</th><th rowspan="2"></th></tr>'; h2 += '</tr>';
+  const body = state.teams.map(t => {
+    let row = '<tr data-t="' + esc(t.id) + '"><td class="team"><input value="' + esc(t.name) + '" aria-label="Название команды" maxlength="40"></td>';
+    for (let r = 0; r < state.rounds; r++) {
+      for (let q = 0; q < state.perRound; q++) row += '<td class="q' + (mark(t.id, r, q) ? ' on' : '') + (q === 0 ? ' rstart' : '') + '" data-r="' + r + '" data-q="' + q + '" aria-label="Тур ' + (r + 1) + ', вопрос ' + (q + 1) + '"><span>✓</span></td>';
+      row += '<td class="rs">' + roundSum(t.id, r) + '</td>';
+    }
+    return row + '<td class="tot rstart">' + total(t.id) + '</td><td class="del"><button type="button" title="Удалить команду">✕</button></td></tr>';
+  }).join('');
+  let foot = '<tr><td class="team">Взяли</td>';
+  for (let r = 0; r < state.rounds; r++) {
+    for (let q = 0; q < state.perRound; q++) foot += '<td' + (q === 0 ? ' class="rstart"' : '') + '>' + state.teams.filter(t => mark(t.id, r, q)).length + '</td>';
+    foot += '<td class="rs"></td>';
+  }
+  foot += '<td class="rstart"></td><td></td></tr>';
+  g.innerHTML = '<thead>' + h1 + h2 + '</thead><tbody>' + body + '</tbody><tfoot>' + foot + '</tfoot>';
+  renderStandings();
+}
+
+$('grid').addEventListener('click', e => {
+  const tr = e.target.closest('tr[data-t]'); if (!tr) return;
+  const t = tr.dataset.t;
+  if (e.target.closest('td.del button')) {
+    const name = (state.teams.find(x => x.id === t) || {}).name || '';
+    if (tr.dataset.confirm === '1') { state.teams = state.teams.filter(x => x.id !== t); delete state.marks[t]; persist(); renderGrid(); }
+    else { tr.dataset.confirm = '1'; const b = e.target.closest('button'); b.textContent = 'Удалить?'; b.style.color = 'var(--danger)'; setTimeout(() => { if (b.isConnected) { tr.dataset.confirm = ''; b.textContent = '✕'; b.style.color = ''; } }, 3000); }
+    return;
+  }
+  const td = e.target.closest('td.q'); if (!td) return;
+  const k = key(td.dataset.r, td.dataset.q);
+  state.marks[t] = state.marks[t] || {};
+  if (state.marks[t][k]) delete state.marks[t][k]; else state.marks[t][k] = 1;
+  persist(); renderGrid();
+});
+$('grid').addEventListener('change', e => {
+  const inp = e.target.closest('td.team input'); if (!inp) return;
+  const t = inp.closest('tr').dataset.t, team = state.teams.find(x => x.id === t);
+  const v = inp.value.trim(); if (team && v) { team.name = v; persist(); renderStandings(); } else inp.value = team ? team.name : '';
+});
+$('addForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = $('newTeam').value.trim(); if (!v) return;
+  state.teams.push({id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name: v});
+  $('newTeam').value = ''; persist(); renderGrid(); $('newTeam').focus();
+});
+$('bSettings').onclick = () => { const s = $('settings'); s.hidden = !s.hidden; $('sRounds').value = state.rounds; $('sPer').value = state.perRound; };
+$('sApply').onclick = () => {
+  const r = Math.max(1, Math.min(10, parseInt($('sRounds').value, 10) || 1));
+  const p = Math.max(1, Math.min(30, parseInt($('sPer').value, 10) || 1));
+  state.rounds = r; state.perRound = p; $('settings').hidden = true; persist(); renderGrid();
+};
+$('bReset').onclick = () => { $('confirm').hidden = false; };
+$('cNo').onclick = () => { $('confirm').hidden = true; };
+$('cYes').onclick = () => { state.marks = {}; $('confirm').hidden = true; persist(); renderGrid(); };
+
+renderGrid();
+
+if (window.claude && window.claude.use) {
+  window.claude.use('db').then(db => {
+    if (!db) return;
+    docRef = db.doc('games/current');
+    const timer = setTimeout(() => { $('saveState').textContent = 'Сервер пока не отвечает, данные сохраняются в этом браузере.'; }, 10000);
+    let first = true;
+    docRef.onSnapshot(snap => {
+      if (snap.fromCache) { if (snap.exists && first) { state = snap.data(); renderGrid(); } return; }
+      clearTimeout(timer);
+      if (first) {
+        first = false;
+        if (snap.exists) { state = JSON.parse(JSON.stringify(snap.data())); renderGrid(); }
+        else if (state.teams.length) flush();
+        $('saveState').textContent = '';
+        return;
+      }
+      if (snap.hasPendingWrites || saving || saveTimer && $('saveState').textContent === 'Сохраняю…') return;
+      if (snap.exists) { state = JSON.parse(JSON.stringify(snap.data())); renderGrid(); }
+    }, err => { clearTimeout(timer); $('saveState').textContent = 'Сервер недоступен (' + (err && err.code || 'ошибка') + '), данные сохраняются в этом браузере.'; });
+  });
+}
+}
+</script>
+</body>
+</html>
