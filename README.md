@@ -131,8 +131,9 @@ Put pictures in the `images/` folder.
 
 ## Scoreboard (`results/`)
 
-`results/index.html` is a separate score sheet for the host: teams as rows, questions grouped by round as columns,
-tap a cell to count an answer. Round totals, grand totals and standings update automatically. Rounds and questions
+`results/index.html` is a separate score sheet for the host: questions grouped by round run down the page and teams
+are the columns, so it works on a phone. Tap a cell to count an answer. Teams are edited as a list (one per line) under
+"Teams & rounds". Round totals, grand totals and standings update automatically. Rounds and questions
 per round are configurable. Everything is kept in the browser's `localStorage`, so it survives a page reload
 (but stays on that one device; a private/incognito window forgets it when closed). On GitHub Pages it is at
 `/pubquiz/results/`. The interface language (English, German, Russian) is picked from the browser and can be
