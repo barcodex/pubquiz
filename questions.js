@@ -7,7 +7,42 @@ window.QUIZ_DATA = {
     "warningBeforeEndSeconds": 10,
     "graceAfterEndSeconds": 10
   },
-  "rounds": [],
+  "rounds": [
+    {
+      "title": "Round 1",
+      "questions": [
+        "q68",
+        "q42",
+        "q55",
+        "q35",
+        "q36",
+        "q62",
+        "q57",
+        "q46"
+      ],
+      "spares": [
+        "q43",
+        "q47"
+      ]
+    },
+    {
+      "title": "Round 2",
+      "questions": [
+        "q54",
+        "q66",
+        "q74",
+        "q05",
+        "q37",
+        "q61",
+        "q58",
+        "q39"
+      ],
+      "spares": [
+        "q63",
+        "q41"
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "q01",
@@ -2631,5 +2666,5 @@ window.QUIZ_DATA = {
       "batch": 2
     }
   ],
-  "_note": "Candidate pool of 80 (batch 1 = first 40, batch 2 = easier and shorter). Fill 'rounds' with lists of question ids, e.g. [{\"title\":\"Round 1\",\"questions\":[\"q01\",...8],\"spares\":[\"q09\",\"q10\"]}]."
+  "quizTitle": "Pub Quiz"
 };
