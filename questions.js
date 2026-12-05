@@ -20,10 +20,7 @@ window.QUIZ_DATA = {
         "q57",
         "q46"
       ],
-      "spares": [
-        "q43",
-        "q47"
-      ]
+      "spares": []
     },
     {
       "title": "Round 2",
@@ -37,10 +34,7 @@ window.QUIZ_DATA = {
         "q58",
         "q39"
       ],
-      "spares": [
-        "q63",
-        "q41"
-      ]
+      "spares": []
     }
   ],
   "questions": [
@@ -2726,5 +2720,12 @@ window.QUIZ_DATA = {
       "batch": 2
     }
   ],
-  "quizTitle": "Pub Quiz"
+  "quizTitle": "Pub Quiz",
+  "reserve": [
+    "q43",
+    "q47",
+    "q63",
+    "q41"
+  ],
+  "_reserveNote": "Spare questions kept for last-minute swaps; not shown in the app. To use one, put its id into a round."
 };
