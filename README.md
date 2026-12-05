@@ -134,7 +134,9 @@ Put pictures in the `images/` folder.
 `results/index.html` is a separate score sheet for the host: teams as rows, questions grouped by round as columns,
 tap a cell to count an answer. Round totals, grand totals and standings update automatically. Rounds and questions
 per round are configurable. Everything is kept in the browser's `localStorage`, so it survives a page reload
-(but stays on that one device). On GitHub Pages it is at `/pubquiz/results/`.
+(but stays on that one device; a private/incognito window forgets it when closed). On GitHub Pages it is at
+`/pubquiz/results/`. The interface language (English, German, Russian) is picked from the browser and can be
+switched in the header; the choice is remembered per browser.
 
 ## Answer pictures
 
