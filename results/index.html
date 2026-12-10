@@ -18,7 +18,6 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-@media(max-width:600px){th.team,td.team{min-width:110px;max-width:130px;padding:0 6px}h1{font-size:26px}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 .band{padding-block:20px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
 header.band{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-bottom:8px}
@@ -35,32 +34,34 @@ button.danger{color:var(--danger);border-color:var(--danger)}
 .pill .nm{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:180px}
 .pill .pt{font-size:28px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
 .pill.first{border-color:var(--sum);background:var(--sumbg)}
-.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
-table{border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums;min-width:100%}
-th,td{border-bottom:1px solid var(--line);text-align:center;padding:0;height:44px}
-thead th{font-size:13px;color:var(--muted);font-weight:600;background:var(--bg);padding:6px 4px}
-thead tr:first-child th{border-bottom:none;color:var(--ink);font-size:14px}
-th.team,td.team{position:sticky;left:0;z-index:1;background:var(--bg);text-align:left;padding:0 10px;min-width:140px;max-width:220px;border-right:1px solid var(--line)}
-td.team input{width:100%;border:none;background:transparent;color:var(--ink);font:inherit;font-weight:600;padding:8px 0}
-td.team input:focus{outline:2px solid var(--tick);border-radius:4px}
-td.q{min-width:40px;cursor:pointer;user-select:none}
-td.q span{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:8px;border:1px dashed var(--line);color:transparent;font-weight:800}
+.scroll{border:1px solid var(--line);border-radius:14px;overflow:clip}
+table{border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums;width:100%;table-layout:fixed}
+th,td{border-bottom:1px solid var(--line);text-align:center;padding:0;height:46px}
+col.qn{width:64px}col.ct{width:52px}
+thead th{position:sticky;top:0;z-index:2;background:var(--bg);font-size:13px;font-weight:700;color:var(--ink);padding:8px 4px;height:auto;vertical-align:bottom;line-height:1.2;overflow-wrap:anywhere;hyphens:auto;border-bottom:2px solid var(--line)}
+thead th.qn,thead th.ct{color:var(--muted);font-weight:600}
+td.qn{font-size:13px;color:var(--muted);font-weight:600}
+td.ct{font-size:13px;color:var(--muted);border-left:1px solid var(--line)}
+tr.rh td{height:auto;padding:14px 10px 6px;text-align:left;font-weight:800;font-size:15px;background:var(--soft)}
+td.q{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+td.q span{display:inline-grid;place-items:center;width:34px;height:34px;max-width:100%;border-radius:8px;border:1px dashed var(--line);color:transparent;font-weight:800}
 td.q.on span{background:var(--tickbg);border:1px solid var(--tick);color:var(--tick)}
-td.q:hover span{border-color:var(--tick)}
-td.rs,th.rs{background:var(--sumbg);color:var(--sum);font-weight:800;min-width:48px}
-td.tot,th.tot{font-weight:800;font-size:18px;min-width:56px;background:var(--soft)}
-th.rstart,td.rstart{border-left:2px solid var(--line)}
-td.del button{border:none;min-height:0;padding:4px 10px;color:var(--muted);background:transparent}
-tfoot td{color:var(--muted);font-size:13px}
-.add{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.add input{font:inherit;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);flex:1 1 200px}
+@media(hover:hover){td.q:hover span{border-color:var(--tick)}}
+tr.rs td{background:var(--sumbg);color:var(--sum);font-weight:800}
+tr.rs td.qn{color:var(--sum)}
+tfoot td{font-weight:800;font-size:18px;background:var(--soft);border-bottom:none}
+tfoot td.qn{font-size:13px;color:var(--ink)}
 .settings{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
 .settings label{display:flex;flex-direction:column;font-size:13px;color:var(--muted);gap:4px}
 .settings input{font:inherit;font-size:16px;width:90px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.settings label.teams{flex:1 1 100%}
+.settings textarea{font:inherit;font-size:16px;width:100%;min-height:150px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
+.settings .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;flex:1 1 100%}
 .confirm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;padding:10px 14px;border:1px solid var(--danger);border-radius:12px}
 .empty{padding:28px;text-align:center;color:var(--muted)}
 .hint{font-size:13px;color:var(--muted);margin:8px 0 0}
 select{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 10px;min-height:40px;cursor:pointer}
+@media(max-width:600px){h1{font-size:26px}col.qn{width:48px}col.ct{width:40px}td.q span{width:30px;height:30px}thead th{font-size:12px}}
 </style>
 </head>
 <body>
@@ -80,10 +81,14 @@ select{font:inherit;font-size:15px;border:1px solid var(--line);background:var(-
 <section class="band" style="padding-top:4px">
   <div class="standings" id="standings"></div>
   <div class="settings" id="settings" hidden>
+    <label class="teams"><span data-i="teamsLabel"></span><textarea id="sTeams" rows="6" autocomplete="off" spellcheck="false"></textarea></label>
     <label><span data-i="rounds"></span><input id="sRounds" type="number" min="1" max="10" inputmode="numeric"></label>
     <label><span data-i="perRound"></span><input id="sPer" type="number" min="1" max="30" inputmode="numeric"></label>
-    <button id="sApply" type="button" class="primary" data-i="apply"></button>
-    <span class="hint" style="margin:0" data-i="keepNote"></span>
+    <div class="row">
+      <button id="sApply" type="button" class="primary" data-i="apply"></button>
+      <button id="sCancel" type="button" data-i="no"></button>
+      <span class="hint" style="margin:0" data-i="keepNote"></span>
+    </div>
   </div>
   <div class="confirm" id="confirm" hidden>
     <span data-i="confirmQ"></span>
@@ -94,10 +99,6 @@ select{font:inherit;font-size:15px;border:1px solid var(--line);background:var(-
 
 <section class="band" style="padding-top:0">
   <div class="scroll"><table id="grid"></table></div>
-  <form class="add" id="addForm">
-    <input id="newTeam" autocomplete="off" maxlength="40">
-    <button type="submit" class="primary" data-i="add"></button>
-  </form>
   <p class="hint"><span id="hintText"></span> <span id="saveState" class="status"></span></p>
 </section>
 
@@ -109,41 +110,41 @@ const shared = !!(window.claude && window.claude.use);
 
 const T = {
   en: {
-    settingsBtn: 'Rounds & questions', reset: 'Clear answers', rounds: 'Rounds', perRound: 'Questions per round', apply: 'Apply',
-    keepNote: 'Ticks for questions that stay in the table are kept.', confirmQ: 'Clear all ticks? The teams stay.', yes: 'Yes, clear', no: 'Cancel',
+    settingsBtn: 'Teams & rounds', reset: 'Clear answers', rounds: 'Rounds', perRound: 'Questions per round', apply: 'Apply',
+    keepNote: 'Ticks are kept for teams and questions that stay in the table.', teamsLabel: 'Teams, one per line (in the order of the columns)', noTeams: 'Add teams in Teams & rounds to get started.', qnum: '#', sum: 'Σ', confirmQ: 'Clear all ticks? The teams stay.', yes: 'Yes, clear', no: 'Cancel',
     teamName: 'Team name', add: 'Add team',
     hintLocal: 'Results are stored in this browser and survive a page reload.',
     hintShared: 'Results are saved with this page, so everyone who opens it sees the same table.',
-    hintClick: 'Click a cell to score an answer, click it again to remove the tick. You can rename a team right in the table.',
+    hintClick: 'Tap a cell to score an answer, tap it again to remove the tick. Teams can be added, renamed, reordered and removed under Teams & rounds.',
     place: n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th') + ' place',
     empty: 'Add teams below to get started.', team: 'Team', round: 'Round', total: 'Total', cell: (r, q) => 'Round ' + r + ', question ' + q,
-    del: 'Remove team', delQ: 'Remove?', correct: 'Correct',
+    del: 'Remove team', delQ: 'Remove?', correct: 'Teams that answered correctly',
     saving: 'Saving…', saved: 'Saved', saveFail: c => 'Could not save to the server (' + c + '); the data is kept in this browser.',
     slow: 'The server is not answering yet; the data is kept in this browser.', down: c => 'Server unavailable (' + c + '); the data is kept in this browser.', err: 'error'
   },
   de: {
-    settingsBtn: 'Runden & Fragen', reset: 'Antworten zurücksetzen', rounds: 'Runden', perRound: 'Fragen pro Runde', apply: 'Übernehmen',
-    keepNote: 'Haken für Fragen, die in der Tabelle bleiben, bleiben erhalten.', confirmQ: 'Alle Haken löschen? Die Teams bleiben.', yes: 'Ja, löschen', no: 'Abbrechen',
+    settingsBtn: 'Teams & Runden', reset: 'Antworten zurücksetzen', rounds: 'Runden', perRound: 'Fragen pro Runde', apply: 'Übernehmen',
+    keepNote: 'Haken für Teams und Fragen, die in der Tabelle bleiben, bleiben erhalten.', teamsLabel: 'Teams, eins pro Zeile (in der Reihenfolge der Spalten)', noTeams: 'Fügen Sie unter „Teams & Runden“ Teams hinzu, um zu beginnen.', qnum: 'Nr.', sum: 'Σ', confirmQ: 'Alle Haken löschen? Die Teams bleiben.', yes: 'Ja, löschen', no: 'Abbrechen',
     teamName: 'Teamname', add: 'Team hinzufügen',
     hintLocal: 'Die Ergebnisse werden in diesem Browser gespeichert und überstehen ein Neuladen der Seite.',
     hintShared: 'Die Ergebnisse werden mit dieser Seite gespeichert, alle Besucher sehen dieselbe Tabelle.',
-    hintClick: 'Klicken Sie auf eine Zelle, um eine Antwort zu werten, und noch einmal, um den Haken zu entfernen. Teamnamen lassen sich direkt in der Tabelle ändern.',
+    hintClick: 'Tippen Sie auf eine Zelle, um eine Antwort zu werten, und noch einmal, um den Haken zu entfernen. Teams lassen sich unter „Teams & Runden“ hinzufügen, umbenennen, umsortieren und entfernen.',
     place: n => n + '. Platz',
     empty: 'Fügen Sie unten Teams hinzu, um zu beginnen.', team: 'Team', round: 'Runde', total: 'Gesamt', cell: (r, q) => 'Runde ' + r + ', Frage ' + q,
-    del: 'Team entfernen', delQ: 'Entfernen?', correct: 'Richtig',
+    del: 'Team entfernen', delQ: 'Entfernen?', correct: 'Teams mit richtiger Antwort',
     saving: 'Speichern…', saved: 'Gespeichert', saveFail: c => 'Speichern auf dem Server fehlgeschlagen (' + c + '), die Daten bleiben in diesem Browser.',
     slow: 'Der Server antwortet noch nicht, die Daten bleiben in diesem Browser.', down: c => 'Server nicht erreichbar (' + c + '), die Daten bleiben in diesem Browser.', err: 'Fehler'
   },
   ru: {
-    settingsBtn: 'Туры и вопросы', reset: 'Обнулить ответы', rounds: 'Туров', perRound: 'Вопросов в туре', apply: 'Применить',
-    keepNote: 'Отметки за вопросы, которые остались в таблице, сохраняются.', confirmQ: 'Стереть все отметки? Команды останутся.', yes: 'Да, обнулить', no: 'Отмена',
+    settingsBtn: 'Команды и туры', reset: 'Обнулить ответы', rounds: 'Туров', perRound: 'Вопросов в туре', apply: 'Применить',
+    keepNote: 'Отметки для команд и вопросов, которые остались в таблице, сохраняются.', teamsLabel: 'Команды, по одной в строке (в порядке столбцов)', noTeams: 'Добавьте команды в разделе «Команды и туры», чтобы начать.', qnum: '№', sum: 'Σ', confirmQ: 'Стереть все отметки? Команды останутся.', yes: 'Да, обнулить', no: 'Отмена',
     teamName: 'Название команды', add: 'Добавить команду',
     hintLocal: 'Результаты хранятся в этом браузере и переживают перезагрузку страницы.',
     hintShared: 'Результаты сохраняются вместе со страницей, все, кто её открыл, видят одну и ту же таблицу.',
-    hintClick: 'Нажмите на клетку, чтобы засчитать ответ, и ещё раз, чтобы снять отметку. Название команды можно исправить прямо в таблице.',
+    hintClick: 'Нажмите на клетку, чтобы засчитать ответ, и ещё раз, чтобы снять отметку. Команды можно добавить, переименовать, переставить и удалить в разделе «Команды и туры».',
     place: n => n + ' место',
     empty: 'Добавьте команды ниже, чтобы начать.', team: 'Команда', round: 'Тур', total: 'Итого', cell: (r, q) => 'Тур ' + r + ', вопрос ' + q,
-    del: 'Удалить команду', delQ: 'Удалить?', correct: 'Взяли',
+    del: 'Удалить команду', delQ: 'Удалить?', correct: 'Сколько команд ответили',
     saving: 'Сохраняю…', saved: 'Сохранено', saveFail: c => 'Не удалось сохранить на сервер (' + c + '), данные остались в этом браузере.',
     slow: 'Сервер пока не отвечает, данные сохраняются в этом браузере.', down: c => 'Сервер недоступен (' + c + '), данные сохраняются в этом браузере.', err: 'ошибка'
   }
@@ -162,7 +163,6 @@ function applyLang() {
   document.documentElement.lang = lang;
   $('lang').value = lang;
   document.querySelectorAll('[data-i]').forEach(el => { el.textContent = t[el.dataset.i]; });
-  $('newTeam').placeholder = t.teamName;
   $('hintText').textContent = (shared ? t.hintShared : t.hintLocal) + ' ' + t.hintClick;
   setStatus(statusKey, statusArg);
   renderGrid();
@@ -207,70 +207,62 @@ function renderStandings() {
   }).join('');
 }
 
+// Questions run down the page, teams across: the page grows downwards and fits a phone.
 function renderGrid() {
   const g = $('grid');
-  if (!state.teams.length) { g.innerHTML = '<tbody><tr><td class="empty">' + esc(t.empty) + '</td></tr></tbody>'; renderStandings(); return; }
-  let h1 = '<tr><th class="team" rowspan="2">' + esc(t.team) + '</th>', h2 = '<tr>';
+  if (!state.teams.length) { g.innerHTML = '<tbody><tr><td class="empty">' + esc(t.noTeams) + '</td></tr></tbody>'; renderStandings(); return; }
+  const n = state.teams.length, span = n + 2;
+  let html = '<colgroup><col class="qn">' + state.teams.map(() => '<col>').join('') + '<col class="ct"></colgroup>';
+  html += '<thead><tr><th class="qn">' + esc(t.qnum) + '</th>' + state.teams.map(tm => '<th title="' + esc(tm.name) + '">' + esc(tm.name) + '</th>').join('') + '<th class="ct" title="' + esc(t.correct) + '">✓</th></tr></thead><tbody>';
   for (let r = 0; r < state.rounds; r++) {
-    h1 += '<th class="rstart" colspan="' + (state.perRound + 1) + '">' + esc(t.round) + ' ' + (r + 1) + '</th>';
-    for (let q = 0; q < state.perRound; q++) h2 += '<th' + (q === 0 ? ' class="rstart"' : '') + '>' + (q + 1) + '</th>';
-    h2 += '<th class="rs">Σ</th>';
-  }
-  h1 += '<th class="tot rstart" rowspan="2">' + esc(t.total) + '</th><th rowspan="2"></th></tr>'; h2 += '</tr>';
-  const body = state.teams.map(tm => {
-    let row = '<tr data-t="' + esc(tm.id) + '"><td class="team"><input value="' + esc(tm.name) + '" aria-label="' + esc(t.teamName) + '" maxlength="40"></td>';
-    for (let r = 0; r < state.rounds; r++) {
-      for (let q = 0; q < state.perRound; q++) row += '<td class="q' + (mark(tm.id, r, q) ? ' on' : '') + (q === 0 ? ' rstart' : '') + '" data-r="' + r + '" data-q="' + q + '" aria-label="' + esc(t.cell(r + 1, q + 1)) + '"><span>✓</span></td>';
-      row += '<td class="rs">' + roundSum(tm.id, r) + '</td>';
+    html += '<tr class="rh"><td colspan="' + span + '">' + esc(t.round) + ' ' + (r + 1) + '</td></tr>';
+    for (let q = 0; q < state.perRound; q++) {
+      html += '<tr><td class="qn">' + (q + 1) + '</td>';
+      for (const tm of state.teams) html += '<td class="q' + (mark(tm.id, r, q) ? ' on' : '') + '" data-t="' + esc(tm.id) + '" data-r="' + r + '" data-q="' + q + '" aria-label="' + esc(tm.name + ': ' + t.cell(r + 1, q + 1)) + '"><span>✓</span></td>';
+      html += '<td class="ct">' + state.teams.filter(tm => mark(tm.id, r, q)).length + '</td></tr>';
     }
-    return row + '<td class="tot rstart">' + total(tm.id) + '</td><td class="del"><button type="button" title="' + esc(t.del) + '">✕</button></td></tr>';
-  }).join('');
-  let foot = '<tr><td class="team">' + esc(t.correct) + '</td>';
-  for (let r = 0; r < state.rounds; r++) {
-    for (let q = 0; q < state.perRound; q++) foot += '<td' + (q === 0 ? ' class="rstart"' : '') + '>' + state.teams.filter(tm => mark(tm.id, r, q)).length + '</td>';
-    foot += '<td class="rs"></td>';
+    html += '<tr class="rs"><td class="qn">' + esc(t.sum) + ' ' + (r + 1) + '</td>' + state.teams.map(tm => '<td>' + roundSum(tm.id, r) + '</td>').join('') + '<td class="ct"></td></tr>';
   }
-  foot += '<td class="rstart"></td><td></td></tr>';
-  g.innerHTML = '<thead>' + h1 + h2 + '</thead><tbody>' + body + '</tbody><tfoot>' + foot + '</tfoot>';
+  html += '</tbody><tfoot><tr><td class="qn">' + esc(t.total) + '</td>' + state.teams.map(tm => '<td>' + total(tm.id) + '</td>').join('') + '<td class="ct"></td></tr></tfoot>';
+  g.innerHTML = html;
   renderStandings();
 }
 
 $('grid').addEventListener('click', e => {
-  const tr = e.target.closest('tr[data-t]'); if (!tr) return;
-  const tid = tr.dataset.t;
-  if (e.target.closest('td.del button')) {
-    if (tr.dataset.confirm === '1') { state.teams = state.teams.filter(x => x.id !== tid); delete state.marks[tid]; persist(); renderGrid(); }
-    else { tr.dataset.confirm = '1'; const b = e.target.closest('button'); b.textContent = t.delQ; b.style.color = 'var(--danger)'; setTimeout(() => { if (b.isConnected) { tr.dataset.confirm = ''; b.textContent = '✕'; b.style.color = ''; } }, 3000); }
-    return;
-  }
   const td = e.target.closest('td.q'); if (!td) return;
-  const k = key(td.dataset.r, td.dataset.q);
+  const tid = td.dataset.t, k = key(td.dataset.r, td.dataset.q);
   state.marks[tid] = state.marks[tid] || {};
   if (state.marks[tid][k]) delete state.marks[tid][k]; else state.marks[tid][k] = 1;
   persist(); renderGrid();
 });
-$('grid').addEventListener('change', e => {
-  const inp = e.target.closest('td.team input'); if (!inp) return;
-  const tid = inp.closest('tr').dataset.t, team = state.teams.find(x => x.id === tid);
-  const v = inp.value.trim(); if (team && v) { team.name = v; persist(); renderStandings(); } else inp.value = team ? team.name : '';
-});
-$('addForm').addEventListener('submit', e => {
-  e.preventDefault();
-  const v = $('newTeam').value.trim(); if (!v) return;
-  state.teams.push({id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name: v});
-  $('newTeam').value = ''; persist(); renderGrid(); $('newTeam').focus();
-});
-$('bSettings').onclick = () => { const s = $('settings'); s.hidden = !s.hidden; $('sRounds').value = state.rounds; $('sPer').value = state.perRound; };
+
+// Team list editor: one name per line. A line that matches an existing name keeps that team (and its ticks);
+// the remaining lines take over the remaining teams in order, so a rename keeps the ticks too.
+function applyTeams(text) {
+  const names = text.split('\n').map(s => s.trim().slice(0, 40)).filter(Boolean);
+  const old = state.teams.slice(), used = new Set(), out = new Array(names.length);
+  names.forEach((nm, i) => { const m = old.find(x => !used.has(x.id) && x.name === nm); if (m) { used.add(m.id); out[i] = {id: m.id, name: nm}; } });
+  const rest = old.filter(x => !used.has(x.id));
+  names.forEach((nm, i) => { if (out[i]) return; const m = rest.shift(); out[i] = m ? {id: m.id, name: nm} : {id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) + i, name: nm}; });
+  const keep = new Set(out.map(x => x.id));
+  for (const id of Object.keys(state.marks)) if (!keep.has(id)) delete state.marks[id];
+  state.teams = out;
+}
+function openSettings() { $('settings').hidden = false; $('sTeams').value = state.teams.map(x => x.name).join('\n'); $('sRounds').value = state.rounds; $('sPer').value = state.perRound; }
+$('bSettings').onclick = () => { if ($('settings').hidden) openSettings(); else $('settings').hidden = true; };
+$('sCancel').onclick = () => { $('settings').hidden = true; };
 $('sApply').onclick = () => {
-  const r = Math.max(1, Math.min(10, parseInt($('sRounds').value, 10) || 1));
-  const p = Math.max(1, Math.min(30, parseInt($('sPer').value, 10) || 1));
-  state.rounds = r; state.perRound = p; $('settings').hidden = true; persist(); renderGrid();
+  state.rounds = Math.max(1, Math.min(10, parseInt($('sRounds').value, 10) || 1));
+  state.perRound = Math.max(1, Math.min(30, parseInt($('sPer').value, 10) || 1));
+  applyTeams($('sTeams').value);
+  $('settings').hidden = true; persist(); renderGrid();
 };
 $('bReset').onclick = () => { $('confirm').hidden = false; };
 $('cNo').onclick = () => { $('confirm').hidden = true; };
 $('cYes').onclick = () => { state.marks = {}; $('confirm').hidden = true; persist(); renderGrid(); };
 
 applyLang();
+if (!state.teams.length) openSettings();
 
 if (shared) {
   window.claude.use('db').then(db => {
@@ -283,7 +275,7 @@ if (shared) {
       clearTimeout(timer);
       if (first) {
         first = false;
-        if (snap.exists) { state = JSON.parse(JSON.stringify(snap.data())); renderGrid(); }
+        if (snap.exists) { state = JSON.parse(JSON.stringify(snap.data())); renderGrid(); if (state.teams.length && !$('settings').hidden && !$('sTeams').value.trim()) openSettings(); }
         else if (state.teams.length) flush();
         setStatus(null);
         return;

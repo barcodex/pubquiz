@@ -313,7 +313,7 @@ kbd {
   max-width: 60ch;
 }
 
-#theme-toggle {
+.sb-btn {
   font: inherit;
   color: inherit;
   background: none;
@@ -323,3 +323,7 @@ kbd {
   margin-left: 0.8rem;
   cursor: pointer;
 }
+#restart.confirm { color: var(--danger); opacity: 1; }
+
+/* Sources are kept in the data but hidden on screen for now: they are noise during the presentation. */
+.meta { display: none; }

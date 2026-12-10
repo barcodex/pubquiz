@@ -39,7 +39,8 @@ Other keys:
 | `Q` / `Esc` | list of all questions and spares; click to jump, or click a spare to put it in place of the current question |
 
 The current position is remembered in the browser, so a page reload continues
-where you were. `Home` goes back to the title screen.
+where you were. `Home` or the "Start over" button in the status bar (click twice) goes back to the title screen.
+Sources are not shown on screen (hidden in `css/style.css`, rule `.meta`).
 
 Tip: browsers only allow sound after the first key press, so press `T` once
 before the game starts to check the speakers.
