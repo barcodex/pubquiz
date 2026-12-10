@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="1800" height="1120">
+  <!-- Two pages of a desk diary. Drawn for this quiz. -->
+  <rect width="900" height="560" rx="24" fill="#f6f1e7"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#2a2622">
+    <g transform="translate(60 50) rotate(-3 190 230)">
+      <rect width="380" height="460" rx="10" fill="#fffdf8" stroke="#d9cfbd" stroke-width="3"/>
+      <rect width="380" height="70" rx="10" fill="#2f5d50"/><rect y="50" width="380" height="20" fill="#2f5d50"/>
+      <text x="190" y="47" text-anchor="middle" font-size="30" fill="#fffdf8" font-weight="700">JULY</text>
+      <text x="190" y="200" text-anchor="middle" font-size="150" font-weight="700">6</text>
+      <line x1="40" y1="250" x2="340" y2="250" stroke="#d9cfbd" stroke-width="2"/>
+      <text x="40" y="300" font-size="22" fill="#8a8172">day of the year</text><text x="340" y="300" text-anchor="end" font-size="34" font-weight="700">187</text>
+      <text x="40" y="350" font-size="22" fill="#8a8172">days left</text><text x="340" y="350" text-anchor="end" font-size="34" font-weight="700">178</text>
+      <line x1="40" y1="380" x2="340" y2="380" stroke="#d9cfbd" stroke-width="2"/>
+      <text x="340" y="425" text-anchor="end" font-size="28" fill="#2f5d50" font-weight="700">= 365</text>
+    </g>
+    <g transform="translate(460 50) rotate(2.5 190 230)">
+      <rect width="380" height="460" rx="10" fill="#fffdf8" stroke="#d9cfbd" stroke-width="3"/>
+      <rect width="380" height="70" rx="10" fill="#2f5d50"/><rect y="50" width="380" height="20" fill="#2f5d50"/>
+      <text x="190" y="47" text-anchor="middle" font-size="30" fill="#fffdf8" font-weight="700">AUGUST</text>
+      <text x="190" y="200" text-anchor="middle" font-size="150" font-weight="700">9</text>
+      <line x1="40" y1="250" x2="340" y2="250" stroke="#d9cfbd" stroke-width="2"/>
+      <text x="40" y="300" font-size="22" fill="#8a8172">day of the year</text><text x="340" y="300" text-anchor="end" font-size="34" font-weight="700" fill="#c0392b">221</text>
+      <text x="40" y="350" font-size="22" fill="#8a8172">days left</text><text x="340" y="350" text-anchor="end" font-size="34" font-weight="700">144</text>
+      <line x1="40" y1="380" x2="340" y2="380" stroke="#d9cfbd" stroke-width="2"/>
+      <text x="340" y="425" text-anchor="end" font-size="28" fill="#2f5d50" font-weight="700">= 365</text>
+    </g>
+  </g>
+</svg>

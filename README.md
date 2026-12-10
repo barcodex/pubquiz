@@ -140,6 +140,11 @@ per round are configurable. Everything is kept in the browser's `localStorage`, 
 `/pubquiz/results/`. The interface language (English, German, Russian) is picked from the browser and can be
 switched in the header; the choice is remembered per browser.
 
+## Tiebreaker
+
+A round with `"tiebreaker": true` in `candidates.json` is played only if teams are tied. It comes after the last
+round, has no "End of round" screen, and its questions have numeric answers: exact answer wins, otherwise the closest.
+
 ## Answer pictures
 
 A pool question can carry `media: {answerImage, answerImageCredit}`. The answer screen then shows the picture on the
