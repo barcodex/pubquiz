@@ -148,5 +148,6 @@ round, has no "End of round" screen, and its questions have numeric answers: exa
 ## Answer pictures
 
 A pool question can carry `media: {answerImage, answerImageCredit}`. The answer screen then shows the picture on the
-left with its credit underneath. The current pictures are hotlinked from Wikimedia Commons (free licences, credited
-on screen), so they need internet at the venue; without it the answer screen simply shows text only.
+left with its credit underneath. The pictures are stored in `images/` (resized to at most 1600 px), so
+the quiz works offline; `answerImageSource` keeps the original URL. Most are from Wikimedia Commons under free licences,
+credited on screen. A picture that fails to load is simply left out.

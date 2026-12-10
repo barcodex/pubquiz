@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Quiz Scoreboard</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<script>try{var th=localStorage.getItem("pubquiz-theme");document.documentElement.setAttribute("data-theme",th==="dark"?"dark":"light")}catch(e){document.documentElement.setAttribute("data-theme","light")}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -44,7 +45,7 @@ td.qn{font-size:13px;color:var(--muted);font-weight:600}
 td.ct{font-size:13px;color:var(--muted);border-left:1px solid var(--line)}
 tr.rh td{height:auto;padding:14px 10px 6px;text-align:left;font-weight:800;font-size:15px;background:var(--soft)}
 td.q{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
-td.q span{display:inline-grid;place-items:center;width:34px;height:34px;max-width:100%;border-radius:8px;border:1px dashed var(--line);color:transparent;font-weight:800}
+td.q span{display:inline-grid;place-items:center;width:34px;height:34px;max-width:100%;border-radius:8px;border:1.5px dashed color-mix(in srgb,var(--tick) 60%,transparent);color:transparent;font-weight:800}
 td.q.on span{background:var(--tickbg);border:1px solid var(--tick);color:var(--tick)}
 @media(hover:hover){td.q:hover span{border-color:var(--tick)}}
 tr.rs td{background:var(--sumbg);color:var(--sum);font-weight:800}
@@ -73,6 +74,7 @@ select{font:inherit;font-size:15px;border:1px solid var(--line);background:var(-
       <option value="de">Deutsch</option>
       <option value="ru">Русский</option>
     </select>
+    <button id="bTheme" type="button"></button>
     <button id="bSettings" type="button" data-i="settingsBtn"></button>
     <button id="bReset" type="button" class="danger" data-i="reset"></button>
   </div>
@@ -110,7 +112,7 @@ const shared = !!(window.claude && window.claude.use);
 
 const T = {
   en: {
-    settingsBtn: 'Teams & rounds', reset: 'Clear answers', rounds: 'Rounds', perRound: 'Questions per round', apply: 'Apply',
+    toDark: 'Dark', toLight: 'Light', settingsBtn: 'Teams & rounds', reset: 'Clear answers', rounds: 'Rounds', perRound: 'Questions per round', apply: 'Apply',
     keepNote: 'Ticks are kept for teams and questions that stay in the table.', teamsLabel: 'Teams, one per line (in the order of the columns)', noTeams: 'Add teams in Teams & rounds to get started.', qnum: '#', sum: 'Σ', confirmQ: 'Clear all ticks? The teams stay.', yes: 'Yes, clear', no: 'Cancel',
     teamName: 'Team name', add: 'Add team',
     hintLocal: 'Results are stored in this browser and survive a page reload.',
@@ -123,7 +125,7 @@ const T = {
     slow: 'The server is not answering yet; the data is kept in this browser.', down: c => 'Server unavailable (' + c + '); the data is kept in this browser.', err: 'error'
   },
   de: {
-    settingsBtn: 'Teams & Runden', reset: 'Antworten zurücksetzen', rounds: 'Runden', perRound: 'Fragen pro Runde', apply: 'Übernehmen',
+    toDark: 'Dunkel', toLight: 'Hell', settingsBtn: 'Teams & Runden', reset: 'Antworten zurücksetzen', rounds: 'Runden', perRound: 'Fragen pro Runde', apply: 'Übernehmen',
     keepNote: 'Haken für Teams und Fragen, die in der Tabelle bleiben, bleiben erhalten.', teamsLabel: 'Teams, eins pro Zeile (in der Reihenfolge der Spalten)', noTeams: 'Fügen Sie unter „Teams & Runden“ Teams hinzu, um zu beginnen.', qnum: 'Nr.', sum: 'Σ', confirmQ: 'Alle Haken löschen? Die Teams bleiben.', yes: 'Ja, löschen', no: 'Abbrechen',
     teamName: 'Teamname', add: 'Team hinzufügen',
     hintLocal: 'Die Ergebnisse werden in diesem Browser gespeichert und überstehen ein Neuladen der Seite.',
@@ -136,7 +138,7 @@ const T = {
     slow: 'Der Server antwortet noch nicht, die Daten bleiben in diesem Browser.', down: c => 'Server nicht erreichbar (' + c + '), die Daten bleiben in diesem Browser.', err: 'Fehler'
   },
   ru: {
-    settingsBtn: 'Команды и туры', reset: 'Обнулить ответы', rounds: 'Туров', perRound: 'Вопросов в туре', apply: 'Применить',
+    toDark: 'Тёмная', toLight: 'Светлая', settingsBtn: 'Команды и туры', reset: 'Обнулить ответы', rounds: 'Туров', perRound: 'Вопросов в туре', apply: 'Применить',
     keepNote: 'Отметки для команд и вопросов, которые остались в таблице, сохраняются.', teamsLabel: 'Команды, по одной в строке (в порядке столбцов)', noTeams: 'Добавьте команды в разделе «Команды и туры», чтобы начать.', qnum: '№', sum: 'Σ', confirmQ: 'Стереть все отметки? Команды останутся.', yes: 'Да, обнулить', no: 'Отмена',
     teamName: 'Название команды', add: 'Добавить команду',
     hintLocal: 'Результаты хранятся в этом браузере и переживают перезагрузку страницы.',
@@ -165,8 +167,18 @@ function applyLang() {
   document.querySelectorAll('[data-i]').forEach(el => { el.textContent = t[el.dataset.i]; });
   $('hintText').textContent = (shared ? t.hintShared : t.hintLocal) + ' ' + t.hintClick;
   setStatus(statusKey, statusArg);
+  themeLabel();
   renderGrid();
 }
+// Light / dark theme, shared with the quiz (same storage key), light by default.
+const isDark = () => document.documentElement.getAttribute('data-theme') === 'dark';
+function themeLabel() { $('bTheme').textContent = isDark() ? t.toLight : t.toDark; }
+$('bTheme').onclick = () => {
+  const th = isDark() ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', th);
+  try { localStorage.setItem('pubquiz-theme', th); } catch (e) {}
+  themeLabel(); $('bTheme').blur();
+};
 $('lang').addEventListener('change', e => { lang = T[e.target.value] ? e.target.value : 'en'; try { localStorage.setItem(LANG_KEY, lang); } catch (err) {} applyLang(); });
 
 const blank = () => ({rounds: 2, perRound: 8, teams: [], marks: {}});
