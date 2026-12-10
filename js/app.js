@@ -555,6 +555,19 @@
   setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light");
   if (themeButton) themeButton.addEventListener("click", function () { toggleTheme(); themeButton.blur(); });
 
+  // Start over: back to the title screen. Asks for a second click so a stray click mid-game does no harm.
+  var restartButton = document.getElementById("restart"), restartTimer = null;
+  function startOver() { state.pos = 0; render(); }
+  if (restartButton) restartButton.addEventListener("click", function () {
+    restartButton.blur();
+    if (restartButton.classList.contains("confirm") || state.pos === 0) {
+      clearTimeout(restartTimer); restartButton.classList.remove("confirm"); restartButton.textContent = "Start over";
+      startOver(); return;
+    }
+    restartButton.classList.add("confirm"); restartButton.textContent = "Click again to start over";
+    restartTimer = setTimeout(function () { restartButton.classList.remove("confirm"); restartButton.textContent = "Start over"; }, 3000);
+  });
+
   document.addEventListener("keydown", function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     var k = e.key;
