@@ -1215,8 +1215,9 @@ window.QUIZ_DATA = {
         "teamsAnsweredPercent": 64.44
       },
       "media": {
-        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sherry_Lynn_%26_Crystal_Gayle_at_The_Grand_Ole_Opry.JPG/1280px-Sherry_Lynn_%26_Crystal_Gayle_at_The_Grand_Ole_Opry.JPG",
-        "answerImageCredit": "Crystal Gayle at the Grand Ole Opry · Vicki DiAdezzio · CC BY-SA 3.0 · Wikimedia Commons"
+        "answerImage": "images/q35.jpg",
+        "answerImageCredit": "Crystal Gayle at the Grand Ole Opry · Vicki DiAdezzio · CC BY-SA 3.0 · Wikimedia Commons",
+        "answerImageSource": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sherry_Lynn_%26_Crystal_Gayle_at_The_Grand_Ole_Opry.JPG/1280px-Sherry_Lynn_%26_Crystal_Gayle_at_The_Grand_Ole_Opry.JPG"
       },
       "batch": 1
     },
@@ -2181,8 +2182,9 @@ window.QUIZ_DATA = {
         "teamsAnsweredPercent": 93.18
       },
       "media": {
-        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/People_with_transparent_umbrellas_in_D%C5%8Dtonbori%2C_Osaka%2C_2016.jpg/1280px-People_with_transparent_umbrellas_in_D%C5%8Dtonbori%2C_Osaka%2C_2016.jpg",
-        "answerImageCredit": "DimiTalen · CC0 · Wikimedia Commons"
+        "answerImage": "images/q63.jpg",
+        "answerImageCredit": "DimiTalen · CC0 · Wikimedia Commons",
+        "answerImageSource": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/People_with_transparent_umbrellas_in_D%C5%8Dtonbori%2C_Osaka%2C_2016.jpg/1280px-People_with_transparent_umbrellas_in_D%C5%8Dtonbori%2C_Osaka%2C_2016.jpg"
       },
       "batch": 2
     },
