@@ -203,8 +203,8 @@ window.QUIZ_DATA = {
         "teamsAnsweredPercent": 43.98
       },
       "media": {
-        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/a/a8/White_House.gov_404_error_1-20-09.JPG",
-        "answerImageCredit": "whitehouse.gov 404 page, 2009 · Public domain · Wikimedia Commons"
+        "answerImage": "images/q05-evolution-404.svg",
+        "answerImageCredit": "Based on \"Human evolution.svg\" by Tkgd2007 · CC BY-SA 3.0 · Wikimedia Commons"
       },
       "batch": 1
     },
@@ -1184,7 +1184,7 @@ window.QUIZ_DATA = {
         "accept": [
           "country music"
         ],
-        "comment": "Every national anthem is about a country, so it's \"country music\". (This is the only pun in the list, and it actually works better in English than in Russian.)",
+        "comment": "Every national anthem is about a country, so it's \"country music\".",
         "hostNote": ""
       },
       "ru": {
@@ -1847,8 +1847,8 @@ window.QUIZ_DATA = {
         "teamsAnsweredPercent": 83.33
       },
       "media": {
-        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sediment_off_the_Yucatan_Peninsula.jpg/1280px-Sediment_off_the_Yucatan_Peninsula.jpg",
-        "answerImageCredit": "Yucatán Peninsula · NASA · Public domain · Wikimedia Commons"
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Yucatan_Peninsula_captured_by_Envisat.jpg/1280px-Yucatan_Peninsula_captured_by_Envisat.jpg",
+        "answerImageCredit": "Yucatán Peninsula from the Envisat satellite · ESA · CC BY-SA 3.0 IGO · Wikimedia Commons"
       },
       "batch": 2
     },
@@ -1949,8 +1949,8 @@ window.QUIZ_DATA = {
         "teamsAnsweredPercent": 89.47
       },
       "media": {
-        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Larbi_Benbarek_-_2.jpg",
-        "answerImageCredit": "Larbi Benbarek · Public domain · Wikimedia Commons"
+        "answerImage": "images/q57-benbarek.jpg",
+        "answerImageCredit": "Larbi Benbarek · archive photo · Le Parisien"
       },
       "batch": 2
     },
