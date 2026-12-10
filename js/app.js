@@ -112,6 +112,7 @@
         return {
           title: r.title,
           subtitle: r.subtitle,
+          tiebreaker: !!r.tiebreaker,
           questions: r.questions.map(conv),
           spares: (r.spares || []).map(conv)
         };
@@ -140,7 +141,8 @@
         flow.push({ type: "question", round: ri, slot: si });
         flow.push({ type: "answer", round: ri, slot: si });
       });
-      flow.push({ type: "roundEnd", round: ri });
+      // A tiebreaker is only played when needed, so it gets no "End of round" screen.
+      if (!r.tiebreaker) flow.push({ type: "roundEnd", round: ri });
     });
     flow.push({ type: "end" });
   }
@@ -377,7 +379,7 @@
         break;
 
       case "roundEnd":
-        var last = screen.round === data.rounds.length - 1;
+        var last = !data.rounds.slice(screen.round + 1).some(function (r) { return !r.tiebreaker; });
         html = '<h1 class="big-title">End of ' + esc(roundTitle(screen.round)) + "</h1>" +
           '<div class="subtitle">' + (last ? "Thank you for playing!" : "Short break") + "</div>" +
           '<div class="press-space">Space — continue</div>';

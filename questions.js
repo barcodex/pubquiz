@@ -35,6 +35,16 @@ window.QUIZ_DATA = {
         "q39"
       ],
       "spares": []
+    },
+    {
+      "title": "Tiebreaker",
+      "subtitle": "Only if teams are tied. Exact answer wins; otherwise the closest.",
+      "tiebreaker": true,
+      "questions": [
+        "tb1",
+        "tb2"
+      ],
+      "spares": []
     }
   ],
   "questions": [
@@ -2718,6 +2728,62 @@ window.QUIZ_DATA = {
       },
       "media": null,
       "batch": 2
+    },
+    {
+      "id": "tb1",
+      "number": null,
+      "theme": "tiebreaker",
+      "batch": "tiebreaker",
+      "en": {
+        "question": "On one page of a desk diary, the numbers 187 and 178 are printed.\nOn another page of the same diary, the number 144 is printed. Which number is printed next to it?",
+        "answer": "221",
+        "accept": [],
+        "comment": "The first number is the day of the year, the second is how many days are left: together they always make 365.\nIf no team is exact, the closest answer wins.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "В ежедневнике автора вопроса на одной из страниц напечатаны числа 187 и 178. Напишите, какое число стоит на другой странице рядом с числом 144.",
+        "answer": "221.",
+        "accept": "",
+        "comment": "В сумме эти числа дают 365. Первое число — количество дней после нового года, второе — до следующего."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 345439,
+        "questionUrl": "https://gotquestions.online/question/345439"
+      },
+      "media": {
+        "answerImage": "images/tb1-diary.svg",
+        "answerImageCredit": "Drawn for this quiz"
+      }
+    },
+    {
+      "id": "tb2",
+      "number": null,
+      "theme": "tiebreaker",
+      "batch": "tiebreaker",
+      "en": {
+        "question": "The Saturn V rocket took the first people to the Moon.\nLEGO made a detailed model of this rocket. How many pieces are in the set?",
+        "answer": "1969",
+        "accept": [],
+        "comment": "The number of pieces matches the year of the first Moon landing, Apollo 11 in 1969.\nIf no team is exact, the closest answer wins.",
+        "hostNote": ""
+      },
+      "ru": {
+        "question": "Ракета “Сатурн-5” участвовала в миссии по высадке человека на Луну. Создатели конструкторов Lego изготовили подробную модель этой ракеты... Из какого количества деталей?",
+        "answer": "1969.",
+        "accept": "",
+        "comment": "количество блоков в конструкторе соответствует году высадки человека на Луну."
+      },
+      "source": {
+        "site": "gotquestions.online",
+        "questionId": 22991,
+        "questionUrl": "https://gotquestions.online/question/22991"
+      },
+      "media": {
+        "answerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Lego_Saturn_V_rocket.jpg/1280px-Lego_Saturn_V_rocket.jpg",
+        "answerImageCredit": "LEGO NASA Apollo Saturn V · Legoktm · CC BY-SA 4.0 · Wikimedia Commons"
+      }
     }
   ],
   "quizTitle": "Pub Quiz",
